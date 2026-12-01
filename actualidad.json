@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "updated": "2026-11-30T06:03:47+01:00",
+  "date": "2026-12-01",
+  "updated": "2026-12-01T06:20:00+01:00",
   "regions": {
     "val": [
       {
@@ -19,6 +19,13 @@
       }
     ],
     "esp": [
+      {
+        "t": "Armando López Guillermo defiende en el precongreso de GEPAC el modelo de las terapias CAR-T en hematología",
+        "s": "En el XXI Congreso Iberoamericano de Pacientes con Cáncer (GEPAC, Madrid), el presidente de la SEHH afirmó que una buena proporción de pacientes tratados con CAR-T se curan, que España lidera Europa en número de casos y resultados y que los resultados en vida real son comparables a los de los ensayos. Recordó que las indicaciones aprobadas y financiadas se dirigen a pacientes que no responden a primera línea o recaen muy pronto. Es una declaración institucional, no un estudio.",
+        "u": "https://sehh.es/noticias-sehh/armando-lopez-guillermo-defiende-en-el-precongreso-gepac-el-modelo-de-exito-de-las-terapias-car-t-en-hematologia/",
+        "src": "SEHH",
+        "d": "2026-11-30"
+      },
       {
         "t": "La SEHH y otras cinco sociedades presentan alegaciones al programa de la nueva especialidad de Laboratorio Clínico",
         "s": "Alegaciones (no una decisión) al borrador del programa oficial de Laboratorio Clínico presentadas por SEHH, SEI, SEIMC, AEGH, ASEBIR y Sociedad Ibérica de Citometría. Según la SEHH, el programa invade competencias como la citomorfología, la biología molecular de las alteraciones de la coagulación y el manejo de la anemia, y una rotación de cuatro meses es insuficiente. Piden retirar o reformular esas competencias.",
@@ -48,11 +55,11 @@
         "d": "2026-11-11"
       },
       {
-        "t": "La AEMPS publica el informe de posicionamiento de nivolumab con AVD en linfoma de Hodgkin avanzado no tratado",
-        "s": "Informe de posicionamiento terapéutico (no una nueva autorización) de nivolumab con doxorrubicina, vinblastina y dacarbazina en linfoma de Hodgkin clásico estadio III-IV no tratado desde los 12 años. Frente a brentuximab-AVD, supervivencia libre de progresión a 2 años del 93 % frente al 83,5 %, con más toxicidad de grado 3 o superior, sobre todo neutropenia. N-AVD se considera preferente de 12 a 17 años y en mayores de 60; de 18 a 60 años, N-AVD y BrECADD son alternativas.",
-        "u": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261110/nuevos-ipt-para-cancer-migrana-aguda-control-de-hambre-obesidad/364770_0.html",
-        "src": "Redacción Médica",
-        "d": "2026-11-10"
+        "t": "La SEHH se suma al manifiesto «Todos contra el cáncer»",
+        "s": "Manifiesto impulsado por la AECC y firmado por más de 50 entidades. Recuerda que en España se diagnostican más de 300.000 casos de cáncer al año, uno de cada diez hematológico, y pide una financiación estable de la investigación mediante un Plan Nacional con fondos propios. Es una adhesión a un manifiesto, no una medida aprobada.",
+        "u": "https://sehh.es/noticias-sehh/la-sehh-se-suma-al-manifiesto-todos-contra-el-cancer-para-llegar-mas-lejos-llegar-a-tiempo-y-llegar-a-todos/",
+        "src": "SEHH",
+        "d": "2026-11-11"
       }
     ],
     "eur": [
@@ -85,13 +92,6 @@
         "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2602435",
         "src": "New England Journal of Medicine",
         "d": "2026-11-11"
-      },
-      {
-        "t": "La FDA autoriza el primer ensayo en humanos de MGX-001, edición génica in vivo para la hemofilia A",
-        "s": "La FDA ha aceptado la solicitud de nuevo fármaco en investigación (IND) de MGX-001 (Metagenomi), terapia de edición génica in vivo que integra de forma dirigida un gen de FVIII bajo el promotor de la albúmina. Permite iniciar el ensayo de fase 1/2 INTEGR8, abierto y de un solo brazo con escalada de dosis, en adultos con hemofilia A moderadamente grave o grave, previsto para el primer semestre de 2027. Es una autorización para ensayar, no una aprobación; no hay datos en humanos.",
-        "u": "https://www.globenewswire.com/news-release/2026/11/10/3400201/0/en/metagenomi-therapeutics-announces-fda-clearance-of-investigational-new-drug-application-for-mgx-001-and-reports-third-quarter-2026-financial-results.html",
-        "src": "Metagenomi (nota de prensa)",
-        "d": "2026-11-10"
       }
     ]
   }
