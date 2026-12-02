@@ -1,28 +1,7 @@
 {
-  "date": "2026-12-01",
-  "updated": "2026-12-01T06:30:00+01:00",
+  "date": "2026-12-02",
+  "updated": "2026-12-02T06:20:00+01:00",
   "items": [
-    {
-      "a": "esp",
-      "d": "2026-12-01",
-      "k": "Curso en línea",
-      "n": "La ficha de la SEHH indica inicio el 1 de diciembre de 2026 y un precio general de 195 euros (gratuito con beca). El programa se imparte en módulos mensuales por webinar en directo de 16:00 a 18:00, dirigido a residentes y especialistas en hematología.",
-      "org": "SEHH",
-      "t": "Programa de Especialización en Hematología, Curso 2: Hematología Clínica No Neoplásica",
-      "u": "https://sehh.es/oferta-formativa/programa-de-especializacion-en-hematologia-curso-2-hematologia-clinica-no-neoplasica/",
-      "w": "En línea (webinars en directo en el Aula Virtual de la SEHH)"
-    },
-    {
-      "a": "esp",
-      "d": "2026-12-01",
-      "h": "17:30",
-      "k": "Encuentro",
-      "n": "Encuentro sobre hemoglobinuria paroxística nocturna de 17:30 a 19:00, según la agenda de la SEHH, con inscripción y programa enlazados. La SEHH indica que los encuentros del ciclo son webinars con inscripción gratuita en su Campus Virtual.",
-      "org": "SEHH y Fundación Española de Hematología y Hemoterapia",
-      "t": "II Encuentro Interregional HPN (2.ª edición)",
-      "u": "https://www.sehh.es/servicios-para-los-socios/agenda/101420-agenda/1015-ii-encuentro-interregional-hpn-2-edicion",
-      "w": "Ver ficha de la SEHH (el ciclo se celebra en formato webinar)"
-    },
     {
       "a": "val",
       "d": "2026-12-03",
@@ -79,6 +58,16 @@
       "w": "En línea (virtual)"
     },
     {
+      "d": "2027-01-12",
+      "t": "Programa de Especialización en Hematología, Curso 3: Hematología Clínica, Neoplasias Mieloides",
+      "w": "Ver ficha de la SEHH (programa de especialización con sesiones en el Aula Virtual)",
+      "a": "esp",
+      "k": "Curso en línea",
+      "org": "SEHH",
+      "u": "https://sehh.es/oferta-formativa/curso-3-hematologia-clinica-neoplasias-mieloides/",
+      "n": "La ficha de la SEHH indica inicio el 12 de enero de 2027 y un precio general de 195 euros (gratuito con solicitud de beca). Horario y formato concretos no publicados en la ficha."
+    },
+    {
       "a": "esp",
       "d": "2027-01-14",
       "e": "2027-01-15",
@@ -87,7 +76,7 @@
       "n": "Reunión híbrida de dos días con resumen de las novedades del ASH, incluido un bloque de hemostasia y trombosis. Inscripción hasta el 8 de enero de 2027 o hasta completar aforo, según la ficha de la SEHH.",
       "org": "SEHH y FEHH",
       "t": "PostASH 2027: conclusiones de la 68.ª reunión anual de la ASH",
-      "u": "https://sehh.es/oferta-formativa/68th-ash-annual-meeting-and-exposition/",
+      "u": "https://sehh.es/oferta-formativa/reunion-anual-de-conclusiones-68th-ash-annual-meeting-and-exposition/",
       "w": "Córdoba, Palacio de Congresos (formato híbrido)"
     },
     {
@@ -102,16 +91,16 @@
       "w": "Lisboa, Portugal (presencial)"
     },
     {
+      "a": "esp",
       "d": "2027-02-18",
       "e": "2027-02-19",
       "h": "16:00",
-      "t": "XIV Curso Teórico-Práctico de Diagnóstico Integrado en Hematología (GECH)",
-      "w": "Madrid, Salón de Actos de la SEHH (formato híbrido: presencial y virtual)",
-      "a": "esp",
       "k": "Curso",
+      "n": "La ficha de la SEHH detalla sesiones el jueves 18 (16:00-19:20) y el viernes 19 (09:00-12:15) de febrero de 2027, aunque la agenda indica 18-19 de enero; conviene confirmar. Inscripción gratuita hasta el 11 de enero de 2027, plazas virtuales ilimitadas.",
       "org": "Grupo Español de Citología Hematológica (GECH) y SEHH",
+      "t": "XIV Curso Teórico-Práctico de Diagnóstico Integrado en Hematología (GECH)",
       "u": "https://sehh.es/oferta-formativa/xiv-curso-teorico-practico-de-disgnostico-integrado-en-hematologia-gech/",
-      "n": "La ficha de la SEHH detalla sesiones el jueves 18 (16:00-19:20) y el viernes 19 (09:00-12:15) de febrero de 2027, aunque la agenda indica 18-19 de enero; conviene confirmar. Inscripción gratuita hasta el 11 de enero de 2027, plazas virtuales ilimitadas."
+      "w": "Madrid, Salón de Actos de la SEHH (formato híbrido: presencial y virtual)"
     },
     {
       "a": "esp",
@@ -180,15 +169,15 @@
       "w": "Praga, República Checa (presencial)"
     },
     {
+      "a": "eur",
       "d": "2027-10-27",
       "e": "2027-10-29",
-      "t": "7th European Congress on Thrombosis and Haemostasis (ECTH 2027)",
-      "w": "Burdeos, Francia, Palais des Congrès",
-      "a": "eur",
       "k": "Congreso",
+      "n": "Congreso europeo de trombosis y hemostasia, con participación de la SETH. La web oficial y un directorio de congresos coinciden en las fechas y la sede; el programa se publicará más adelante.",
       "org": "ECTH",
+      "t": "7th European Congress on Thrombosis and Haemostasis (ECTH 2027)",
       "u": "https://www.ecth.org/",
-      "n": "Congreso europeo de trombosis y hemostasia, con participación de la SETH. La web oficial y un directorio de congresos coinciden en las fechas y la sede; el programa se publicará más adelante."
+      "w": "Burdeos, Francia, Palais des Congrès"
     }
   ]
 }
