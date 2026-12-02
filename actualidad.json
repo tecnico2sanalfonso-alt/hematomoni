@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "updated": "2026-12-01T06:20:00+01:00",
+  "date": "2026-12-02",
+  "updated": "2026-12-02T06:40:00+01:00",
   "regions": {
     "val": [
       {
@@ -19,6 +19,13 @@
       }
     ],
     "esp": [
+      {
+        "t": "Nueva guía práctica para la reincorporación al trabajo tras un tratamiento hematooncológico",
+        "s": "Protocolo del Grupo Cero, con la colaboración de la SEHH, que da a las empresas un marco práctico para la reincorporación y la adaptación del puesto tras leucemia, linfoma o mieloma, con el fin de prevenir retornos precipitados, nuevas bajas y abandonos. Según datos propios del Grupo Cero, más del 65% de los afectados percibe un impacto laboral negativo (78% en linfoma). Es una guía de una asociación de pacientes, no una norma.",
+        "u": "https://sehh.es/noticias-sehh/nueva-guia-practica-para-la-reincorporacion-al-trabajo-tras-un-tratamiento-hematooncologico/",
+        "src": "SEHH",
+        "d": "2026-12-01"
+      },
       {
         "t": "Armando López Guillermo defiende en el precongreso de GEPAC el modelo de las terapias CAR-T en hematología",
         "s": "En el XXI Congreso Iberoamericano de Pacientes con Cáncer (GEPAC, Madrid), el presidente de la SEHH afirmó que una buena proporción de pacientes tratados con CAR-T se curan, que España lidera Europa en número de casos y resultados y que los resultados en vida real son comparables a los de los ensayos. Recordó que las indicaciones aprobadas y financiadas se dirigen a pacientes que no responden a primera línea o recaen muy pronto. Es una declaración institucional, no un estudio.",
@@ -48,21 +55,21 @@
         "d": "2026-11-18"
       },
       {
-        "t": "La SEHH y la SEOR firman un convenio marco de colaboración en formación e investigación",
-        "s": "La Sociedad Española de Hematología y Hemoterapia y la Sociedad Española de Oncología Radioterápica firman un convenio marco de dos años prorrogables para reforzar la formación y la investigación clínica, que se desarrollará mediante acuerdos específicos.",
-        "u": "https://www.consalud.es/profesionales/medicina/oncologos-radioterapicos-y-hematologos-firman-un-acuerdo-para-potenciar-la-formacion-y-la-investigacion.html",
-        "src": "ConSalud",
-        "d": "2026-11-11"
-      },
-      {
-        "t": "La SEHH se suma al manifiesto «Todos contra el cáncer»",
-        "s": "Manifiesto impulsado por la AECC y firmado por más de 50 entidades. Recuerda que en España se diagnostican más de 300.000 casos de cáncer al año, uno de cada diez hematológico, y pide una financiación estable de la investigación mediante un Plan Nacional con fondos propios. Es una adhesión a un manifiesto, no una medida aprobada.",
-        "u": "https://sehh.es/noticias-sehh/la-sehh-se-suma-al-manifiesto-todos-contra-el-cancer-para-llegar-mas-lejos-llegar-a-tiempo-y-llegar-a-todos/",
+        "t": "La SEHH celebra una jornada sobre el riesgo de infección en mieloma múltiple tratado con terapias anti-BCMA",
+        "s": "Jornada de formación continua coordinada por Ramón García Sanz (Hospital Gregorio Marañón), con 150 alumnos, sobre inmunodeficiencia secundaria y riesgo infeccioso con CAR-T y anticuerpos biespecíficos anti-BCMA, vacunación, profilaxis antibiótica e inmunoglobulinas. Es una actividad formativa, no una guía.",
+        "u": "https://sehh.es/noticias-sehh/el-riesgo-de-infeccion-en-mieloma-multiple-a-debate-en-una-jornada-de-formacion/",
         "src": "SEHH",
-        "d": "2026-11-11"
+        "d": "2026-11-18"
       }
     ],
     "eur": [
+      {
+        "t": "La EHA resume su actividad institucional europea para el desarrollo y el acceso a las terapias CAR-T",
+        "s": "Artículo de la EHA sobre su trabajo de incidencia política: financiación europea (Horizon Europe, EU4Health, futura European Biotech Act), reducción de la burocracia en ensayos clínicos ante la revisión del Reglamento de Ensayos Clínicos y defensa de la exención hospitalaria, citando el CAR-T académico del Hospital Clínic de Barcelona. Es un texto institucional, no una decisión regulatoria.",
+        "u": "https://ehaweb.org/about-eha/news-updates/how-european-affairs-impacts-car-t-cell-therapy-development-and-access",
+        "src": "EHA",
+        "d": "2026-11-25"
+      },
       {
         "t": "Novedades de la EMA en noviembre: recomendado el genérico Ruxolitinib Krka y nueva indicación de Gazyvaro",
         "s": "Según el resumen de EHA, el CHMP recomendó la aprobación del genérico Ruxolitinib Krka (mielofibrosis, policitemia vera y enfermedad injerto contra huésped); es una recomendación, pendiente de decisión de la Comisión Europea. También recoge una nueva indicación de Gazyvaro (obinutuzumab), cuyo resumen lo describe para LLC, linfoma folicular y lupus, y una comunicación de seguridad (DHPC) de Caelyx.",
@@ -85,13 +92,6 @@
         "u": "https://www.biospace.com/press-releases/novo-submits-etavopivat-an-investigational-once-daily-therapy-for-adolescents-and-adults-living-with-sickle-cell-disease-to-the-fda-and-ema-for-approval",
         "src": "Novo Nordisk (nota de prensa)",
         "d": "2026-11-13"
-      },
-      {
-        "t": "NEJM: aspirina, warfarina o rivaroxabán durante 30 días tras artroplastia de cadera o rodilla",
-        "s": "Ensayo pragmático de no inferioridad con 18.883 pacientes aleatorizados (15.317 en el análisis por protocolo) a aspirina 81 mg cada 12 horas, warfarina (INR objetivo 2,0) o rivaroxabán 10 mg diarios durante 30 días. La aspirina no alcanzó la no inferioridad frente a rivaroxabán ni warfarina en muerte o ETV sintomática a 6 meses, con riesgos absolutos bajos y próximos entre brazos (en torno al 0,9-1,2 %). Publicado en línea el 11 de noviembre.",
-        "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2602435",
-        "src": "New England Journal of Medicine",
-        "d": "2026-11-11"
       }
     ]
   }

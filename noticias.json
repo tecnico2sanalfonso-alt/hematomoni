@@ -1,6 +1,12 @@
 {
-  "date": "2026-12-01",
-  "updated": "2026-12-01T06:20:00+01:00",
-  "main": null,
+  "date": "2026-12-02",
+  "updated": "2026-12-02T06:40:00+01:00",
+  "main": {
+    "title": "Nueva guía práctica para la reincorporación al trabajo tras un tratamiento hematooncológico",
+    "summary": "El Grupo Cero, con la colaboración de la SEHH, ha presentado un protocolo de reincorporación y adaptación del puesto de trabajo tras un tratamiento oncohematológico, dirigido a pacientes y empresas. Según datos propios del Grupo Cero, más del 65% de las personas con cáncer hematológico percibe un impacto laboral negativo tras el diagnóstico, cifra que llega al 78% en el linfoma.",
+    "why": "Ofrece un documento descargable al que remitir a pacientes con leucemia, linfoma o mieloma que preparan su vuelta al trabajo con fatiga o secuelas cognitivas.",
+    "url": "https://sehh.es/noticias-sehh/nueva-guia-practica-para-la-reincorporacion-al-trabajo-tras-un-tratamiento-hematooncologico/",
+    "source": "SEHH"
+  },
   "secondary": null
 }
