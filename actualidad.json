@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "updated": "2026-12-02T06:40:00+01:00",
+  "date": "2026-12-03",
+  "updated": "2026-12-03T06:15:00+01:00",
   "regions": {
     "val": [
       {
@@ -9,13 +9,6 @@
         "u": "https://sehh.es/noticias-sehh/un-nuevo-manual-reune-el-conocimiento-sobre-las-enfermedades-del-complemento/",
         "src": "SEHH",
         "d": "2026-11-25"
-      },
-      {
-        "t": "XXVI Maratón de Donación de Sangre en la Diputación de Alicante",
-        "s": "Organizado por el Centro de Transfusión de la Comunitat Valenciana con la Diputación de Alicante en el Palacio Provincial: viernes 13 de noviembre de 16:00 a 21:00 y sábado 14 de 9:30 a 14:00 y de 16:00 a 21:00. Se puede donar sangre y plasma.",
-        "u": "https://www.diputacionalicante.es/noticias/la-diputacion-de-alicante-acoge-este-fin-de-semana-su-tradicional-maraton-de-donacion-de-sangre-4/",
-        "src": "Diputación de Alicante",
-        "d": "2026-11-12"
       }
     ],
     "esp": [
