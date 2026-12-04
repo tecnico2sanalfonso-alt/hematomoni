@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "updated": "2026-12-03T06:15:00+01:00",
+  "date": "2026-12-04",
+  "updated": "2026-12-04T06:04:12+01:00",
   "regions": {
     "val": [
       {
@@ -12,6 +12,13 @@
       }
     ],
     "esp": [
+      {
+        "t": "La SEHH y el Grupo de Estudio Latinoamericano de Linfoproliferativos (GELL) firman un convenio de colaboración",
+        "s": "Convenio marco (no un programa ya concretado) para promover la formación continuada de los socios, impulsar proyectos de investigación conjuntos en enfermedades linfoproliferativas e intercambiar información científica, mediante cursos, seminarios y conferencias que se definirán en acuerdos específicos. Una comisión con dos representantes de cada entidad hará el seguimiento. La SEHH coorganiza además el V Congreso y IV Cumbre Iberoamericana de Hematología, del 22 al 24 de abril de 2027 en Cartagena de Indias.",
+        "u": "https://sehh.es/noticias-sehh/la-sehh-y-el-gell-firman-un-convenio-para-promover-la-formacion-continuada-de-sus-socios/",
+        "src": "SEHH",
+        "d": "2026-12-03"
+      },
       {
         "t": "Nueva guía práctica para la reincorporación al trabajo tras un tratamiento hematooncológico",
         "s": "Protocolo del Grupo Cero, con la colaboración de la SEHH, que da a las empresas un marco práctico para la reincorporación y la adaptación del puesto tras leucemia, linfoma o mieloma, con el fin de prevenir retornos precipitados, nuevas bajas y abandonos. Según datos propios del Grupo Cero, más del 65% de los afectados percibe un impacto laboral negativo (78% en linfoma). Es una guía de una asociación de pacientes, no una norma.",
@@ -41,13 +48,6 @@
         "d": "2026-11-18"
       },
       {
-        "t": "La SEHH incorpora a HematoBot un asistente virtual de cardiooncología",
-        "s": "Nuevo chatbot de HematoBot, dirigido a los socios de la SEHH y desarrollado con la colaboración de Lilly, para consultar información científica sobre la valoración del riesgo cardiovascular en pacientes con leucemia linfocítica crónica. Se suma a los dos asistentes ya disponibles, sobre toxicidad y tratamiento en mieloma múltiple y sobre fragilidad y nutrición en mieloma.",
-        "u": "https://sehh.es/noticias-sehh/la-sehh-incorpora-a-hematobot-un-nuevo-asistente-de-cardiooncologia/",
-        "src": "SEHH",
-        "d": "2026-11-18"
-      },
-      {
         "t": "La SEHH celebra una jornada sobre el riesgo de infección en mieloma múltiple tratado con terapias anti-BCMA",
         "s": "Jornada de formación continua coordinada por Ramón García Sanz (Hospital Gregorio Marañón), con 150 alumnos, sobre inmunodeficiencia secundaria y riesgo infeccioso con CAR-T y anticuerpos biespecíficos anti-BCMA, vacunación, profilaxis antibiótica e inmunoglobulinas. Es una actividad formativa, no una guía.",
         "u": "https://sehh.es/noticias-sehh/el-riesgo-de-infeccion-en-mieloma-multiple-a-debate-en-una-jornada-de-formacion/",
@@ -69,23 +69,8 @@
         "u": "https://ehaweb.org/about-eha/european-affairs/regulatory-affairs-and-scientific-relations/selected-ema-news/selected-ema-news-november-2026",
         "src": "EHA",
         "d": "2026-11-23"
-      },
-      {
-        "t": "La Comisión Europea aprueba denecimig (Frehemgo) para la profilaxis de la hemofilia A con o sin inhibidores",
-        "s": "Aprobación de la Comisión Europea, tras la opinión favorable del CHMP del 17 de septiembre de 2026, de denecimig, mimético del factor VIIIa, como profilaxis rutinaria en adultos y niños con hemofilia A con o sin inhibidores, con pauta mensual, cada dos semanas o semanal. En FRONTIER2 redujo significativamente la tasa anualizada de sangrados frente a la profilaxis previa con factor y al tratamiento a demanda.",
-        "u": "https://www.globenewswire.com/news-release/2026/11/13/3402854/0/en/frehemgo-denecimig-approved-in-the-eu-for-haemophilia-a-with-a-choice-of-monthly-every-two-weeks-or-weekly-dosing.html",
-        "src": "Novo Nordisk (nota de prensa)",
-        "d": "2026-11-13"
       }
     ],
-    "mun": [
-      {
-        "t": "Novo Nordisk solicita a la FDA y a la EMA la aprobación de etavopivat en la enfermedad de células falciformes",
-        "s": "Solicitudes presentadas (no aprobación) para etavopivat oral de toma diaria en pacientes de 12 años o más, basadas en el ensayo de fase 3 HIBISCUS: reducción del 27 % de las crisis vasooclusivas frente a placebo. Se esperan decisiones de la FDA y de la EMA en 2027.",
-        "u": "https://www.biospace.com/press-releases/novo-submits-etavopivat-an-investigational-once-daily-therapy-for-adolescents-and-adults-living-with-sickle-cell-disease-to-the-fda-and-ema-for-approval",
-        "src": "Novo Nordisk (nota de prensa)",
-        "d": "2026-11-13"
-      }
-    ]
+    "mun": []
   }
 }
