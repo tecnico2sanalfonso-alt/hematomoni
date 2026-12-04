@@ -1,29 +1,7 @@
 {
- "date": "2026-12-03",
- "updated": "2026-12-03T06:20:00+01:00",
+ "date": "2026-12-04",
+ "updated": "2026-12-04T06:02:44+01:00",
  "items": [
-  {
-   "a": "val",
-   "d": "2026-12-03",
-   "h": "16:00",
-   "k": "Jornada",
-   "n": "Jornada sobre avances científicos y retos en enfermedades de la sangre, con un espacio dedicado al linfoma, dirigida a profesionales sanitarios, investigadores y asociaciones. Comienza a las 16:00 en el IIS La Fe, según la página de ASLEUVAL.",
-   "org": "ASLEUVAL, con patrocinio de Sanofi, CSL, GSK, Menarini y Stemline",
-   "t": "V Jornada de Investigación y Ciencia centrada en el paciente",
-   "u": "https://asleuval.org/asleuval-celebra-su-v-jornada-de-investigacion-y-ciencia-centrada-en-el-paciente-el-proximo-3-de-diciembre-en-valencia/",
-   "w": "Valencia, Auditorio del Instituto de Investigación Sanitaria La Fe"
-  },
-  {
-   "a": "esp",
-   "d": "2026-12-03",
-   "h": "17:00",
-   "k": "Webinar",
-   "n": "Webinar destacado en la agenda de eventos de la SETH, el jueves 3 de diciembre de 2026 de 17:00 a 18:00. Inscripción y ponentes no confirmados: consultar la ficha en la web de la SETH.",
-   "org": "Sociedad Española de Trombosis y Hemostasia (SETH)",
-   "t": "Webinar SETH: Desenmascarando los trastornos plaquetarios congénitos",
-   "u": "https://seth.es/eventos/",
-   "w": "En línea"
-  },
   {
    "a": "esp",
    "d": "2026-12-10",
@@ -114,14 +92,14 @@
    "w": "Madrid, Hotel Chamartín The One (presencial)"
   },
   {
-   "d": "2027-03-09",
-   "t": "II Encuentros Interregionales HPN: tercera sesión, nefropatía en HPN",
-   "w": "En línea (virtual)",
    "a": "esp",
+   "d": "2027-03-09",
    "k": "Encuentro formativo",
+   "n": "Ciclo virtual de la SEHH sobre hemoglobinuria paroxística nocturna (29/09/2026 a 09/03/2027); la última sesión trata la nefropatía en HPN. Inscripción en la web de la SEHH.",
    "org": "SEHH",
+   "t": "II Encuentros Interregionales HPN: tercera sesión, nefropatía en HPN",
    "u": "https://sehh.es/oferta-formativa/ii-encuentros-interregionales-hpn/",
-   "n": "Ciclo virtual de la SEHH sobre hemoglobinuria paroxística nocturna (29/09/2026 a 09/03/2027); la última sesión trata la nefropatía en HPN. Inscripción en la web de la SEHH."
+   "w": "En línea (virtual)"
   },
   {
    "a": "eur",
@@ -168,15 +146,15 @@
    "w": "Barcelona (formato híbrido)"
   },
   {
+   "a": "eur",
    "d": "2027-06-26",
    "e": "2027-06-30",
-   "t": "ISTH 2027 Congress",
-   "w": "Vancouver, Canadá, Vancouver Convention Centre",
-   "a": "eur",
    "k": "Congreso internacional",
+   "n": "Congreso mundial de trombosis y hemostasia, anunciado por la ISTH para Vancouver del 26 al 30 de junio de 2027. Plazo de resúmenes previsto hacia el 11 de enero de 2027 (por confirmar en la web oficial).",
    "org": "International Society on Thrombosis and Haemostasis (ISTH)",
+   "t": "ISTH 2027 Congress",
    "u": "https://www.isthcongress.org/",
-   "n": "Congreso mundial de trombosis y hemostasia, anunciado por la ISTH para Vancouver del 26 al 30 de junio de 2027. Plazo de resúmenes previsto hacia el 11 de enero de 2027 (por confirmar en la web oficial)."
+   "w": "Vancouver, Canadá, Vancouver Convention Centre"
   },
   {
    "a": "eur",
