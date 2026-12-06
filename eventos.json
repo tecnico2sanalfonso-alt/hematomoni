@@ -1,17 +1,28 @@
 {
-  "date": "2026-12-05",
-  "updated": "2026-12-05T06:02:39+01:00",
+  "date": "2026-12-06",
+  "updated": "2026-12-06T06:20:00+01:00",
   "items": [
     {
+      "a": "esp",
       "d": "2026-06-15",
       "e": "2027-03-15",
-      "t": "Curso Situaciones Especiales en Trombosis (6.ª edición), SETH Campus 2026",
-      "w": "En línea (Campus SETH)",
-      "a": "esp",
       "k": "Curso en línea",
+      "n": "Curso en línea disponible del 15 de junio de 2026 al 15 de marzo de 2027; inscripción abierta hasta el 15 de febrero de 2027, gratuita para socios de la SETH. Trata tromboembolismo venoso en pacientes con alto riesgo hemorrágico, insuficiencia renal y fibrilación auricular.",
       "org": "Sociedad Española de Trombosis y Hemostasia (SETH), con patrocinio de ROVI",
+      "t": "Curso Situaciones Especiales en Trombosis (6.ª edición), SETH Campus 2026",
       "u": "https://seth.es/seth-campus-2026/",
-      "n": "Curso en línea disponible del 15 de junio de 2026 al 15 de marzo de 2027; inscripción abierta hasta el 15 de febrero de 2027, gratuita para socios de la SETH. Trata tromboembolismo venoso en pacientes con alto riesgo hemorrágico, insuficiencia renal y fibrilación auricular."
+      "w": "En línea (Campus SETH)"
+    },
+    {
+      "d": "2026-10-26",
+      "e": "2027-01-26",
+      "t": "Curso online Diagnóstico y nuevo abordaje en coagulopatías (edición octubre 2026 - enero 2027)",
+      "w": "En línea",
+      "a": "esp",
+      "k": "Curso",
+      "org": "Real Fundación Victoria Eugenia (RFVE), con aval de la SETH",
+      "u": "https://seth.es/formacion/diagnostico-nuevo-abordaje-coagulopatias-2026/",
+      "n": "Curso en línea para profesionales de medicina y enfermería sobre diagnóstico y abordaje actual de las coagulopatías; la edición en curso va del 26 de octubre de 2026 al 26 de enero de 2027 según la SETH y la SEHH. Confirmar en la web de la RFVE si la matrícula sigue abierta."
     },
     {
       "a": "esp",
@@ -67,6 +78,17 @@
       "t": "PostASH 2027: conclusiones de la 68.ª reunión anual de la ASH",
       "u": "https://sehh.es/oferta-formativa/reunion-anual-de-conclusiones-68th-ash-annual-meeting-and-exposition/",
       "w": "Córdoba, Palacio de Congresos (formato híbrido)"
+    },
+    {
+      "d": "2027-01-26",
+      "h": "16:00",
+      "t": "Post ASH 2027 del GELMC",
+      "w": "En línea",
+      "a": "esp",
+      "k": "Reunión post-congreso",
+      "org": "Grupo Español de Leucemia Mieloide Crónica (GELMC)",
+      "u": "https://www.gelmc.net/agenda/",
+      "n": "Sesión en línea de 16:00 a 18:00 con las novedades del congreso ASH 2026 en leucemia mieloide crónica, según la agenda del GELMC, donde se puede descargar el programa."
     },
     {
       "a": "eur",
