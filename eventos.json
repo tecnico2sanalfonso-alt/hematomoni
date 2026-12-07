@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "updated": "2026-12-06T06:20:00+01:00",
+  "date": "2026-12-07",
+  "updated": "2026-12-07T06:30:00+01:00",
   "items": [
     {
       "a": "esp",
@@ -14,15 +14,15 @@
       "w": "En línea (Campus SETH)"
     },
     {
+      "a": "esp",
       "d": "2026-10-26",
       "e": "2027-01-26",
-      "t": "Curso online Diagnóstico y nuevo abordaje en coagulopatías (edición octubre 2026 - enero 2027)",
-      "w": "En línea",
-      "a": "esp",
       "k": "Curso",
+      "n": "Curso en línea para profesionales de medicina y enfermería sobre diagnóstico y abordaje actual de las coagulopatías; la edición en curso va del 26 de octubre de 2026 al 26 de enero de 2027 según la SETH y la SEHH. Confirmar en la web de la RFVE si la matrícula sigue abierta.",
       "org": "Real Fundación Victoria Eugenia (RFVE), con aval de la SETH",
+      "t": "Curso online Diagnóstico y nuevo abordaje en coagulopatías (edición octubre 2026 - enero 2027)",
       "u": "https://seth.es/formacion/diagnostico-nuevo-abordaje-coagulopatias-2026/",
-      "n": "Curso en línea para profesionales de medicina y enfermería sobre diagnóstico y abordaje actual de las coagulopatías; la edición en curso va del 26 de octubre de 2026 al 26 de enero de 2027 según la SETH y la SEHH. Confirmar en la web de la RFVE si la matrícula sigue abierta."
+      "w": "En línea"
     },
     {
       "a": "esp",
@@ -80,15 +80,26 @@
       "w": "Córdoba, Palacio de Congresos (formato híbrido)"
     },
     {
+      "a": "esp",
       "d": "2027-01-26",
       "h": "16:00",
-      "t": "Post ASH 2027 del GELMC",
-      "w": "En línea",
-      "a": "esp",
       "k": "Reunión post-congreso",
+      "n": "Sesión en línea de 16:00 a 18:00 con las novedades del congreso ASH 2026 en leucemia mieloide crónica, según la agenda del GELMC, donde se puede descargar el programa.",
       "org": "Grupo Español de Leucemia Mieloide Crónica (GELMC)",
+      "t": "Post ASH 2027 del GELMC",
       "u": "https://www.gelmc.net/agenda/",
-      "n": "Sesión en línea de 16:00 a 18:00 con las novedades del congreso ASH 2026 en leucemia mieloide crónica, según la agenda del GELMC, donde se puede descargar el programa."
+      "w": "En línea"
+    },
+    {
+      "d": "2027-02-02",
+      "e": "2027-02-05",
+      "t": "20th EAHAD Annual Congress (EAHAD 2027)",
+      "w": "Bruselas, Bélgica (presencial)",
+      "a": "eur",
+      "k": "Congreso",
+      "org": "European Association for Haemophilia and Allied Disorders (EAHAD)",
+      "u": "https://eahadcongress.com/",
+      "n": "Edición especial del 20.º aniversario del congreso europeo de hemofilia y trastornos hemorrágicos, del 2 al 5 de febrero de 2027 en Bruselas, según la web oficial y el anuncio de EAHAD."
     },
     {
       "a": "eur",
@@ -166,6 +177,27 @@
       "t": "EHA Topics-in-Focus Preceptorship on Hemoglobinopathies",
       "u": "https://ehaweb.org/connect-network/meetings/eha-topics-in-focus-preceptorship-on-hemoglobinopathies",
       "w": "Verona, Italia (presencial)"
+    },
+    {
+      "d": "2027-05-12",
+      "t": "III Curso de formación de residentes en neoplasias mieloproliferativas crónicas",
+      "w": "Valencia, Hotel Primus (Sala Ópera)",
+      "a": "val",
+      "k": "Curso",
+      "org": "Grupo Español de Enfermedades Mieloproliferativas Crónicas Filadelfia Negativas (GEMFIN)",
+      "u": "https://www.gemfin.org/agenda-2027/",
+      "n": "Curso para residentes previsto el 12 de mayo de 2027 en el Hotel Primus de Valencia, según la agenda 2027 del GEMFIN."
+    },
+    {
+      "d": "2027-05-12",
+      "e": "2027-05-13",
+      "t": "XI Reunión Anual GEMFIN",
+      "w": "Valencia, Museo de las Ciencias Príncipe Felipe",
+      "a": "val",
+      "k": "Reunión anual",
+      "org": "Grupo Español de Enfermedades Mieloproliferativas Crónicas Filadelfia Negativas (GEMFIN)",
+      "u": "https://www.gemfin.org/agenda-2027/",
+      "n": "Reunión anual del grupo cooperativo de neoplasias mieloproliferativas los días 12 y 13 de mayo de 2027 en el Museo de las Ciencias de Valencia, según la agenda 2027 del GEMFIN."
     },
     {
       "a": "esp",
