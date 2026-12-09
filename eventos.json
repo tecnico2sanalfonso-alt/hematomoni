@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "updated": "2026-12-08T06:03:09+01:00",
+ "date": "2026-12-09",
+ "updated": "2026-12-09T06:02:47+01:00",
  "items": [
   {
    "a": "esp",
@@ -14,26 +14,26 @@
    "w": "En línea (Campus SETH)"
   },
   {
+   "a": "esp",
    "d": "2026-10-05",
    "e": "2027-01-05",
-   "t": "Curso online El papel del laboratorio en los trastornos de la coagulación (3.ª edición)",
-   "w": "En línea",
-   "a": "esp",
    "k": "Curso en línea",
+   "n": "La página de formación en línea de la SEHH recoge la 3.ª edición del 5 de octubre de 2026 al 5 de enero de 2027. Curso de laboratorio de hemostasia con tres meses para completarlo.",
    "org": "Real Fundación Victoria Eugenia (RFVE), con aval científico de la SETH y la SEHH",
+   "t": "Curso online El papel del laboratorio en los trastornos de la coagulación (3.ª edición)",
    "u": "https://sehh.es/servicios-para-los-socios/formacion-online",
-   "n": "La página de formación en línea de la SEHH recoge la 3.ª edición del 5 de octubre de 2026 al 5 de enero de 2027. Curso de laboratorio de hemostasia con tres meses para completarlo."
+   "w": "En línea"
   },
   {
+   "a": "esp",
    "d": "2026-10-13",
    "e": "2027-01-13",
-   "t": "Curso online Terapia Génica (edición octubre 2026 - enero 2027)",
-   "w": "En línea",
-   "a": "esp",
    "k": "Curso en línea",
+   "n": "La ficha de la SETH indica una convocatoria del 13 de octubre de 2026 al 13 de enero de 2027, dirigida a profesionales de medicina y enfermería. Centrado en terapia génica en hemofilia.",
    "org": "Real Fundación Victoria Eugenia (RFVE), con la SETH y la SEHH",
+   "t": "Curso online Terapia Génica (edición octubre 2026 - enero 2027)",
    "u": "https://seth.es/formacion/curso-online-terapia-genica-2026/",
-   "n": "La ficha de la SETH indica una convocatoria del 13 de octubre de 2026 al 13 de enero de 2027, dirigida a profesionales de medicina y enfermería. Centrado en terapia génica en hemofilia."
+   "w": "En línea"
   },
   {
    "a": "esp",
@@ -190,15 +190,15 @@
    "w": "Niza, Francia (presencial)"
   },
   {
+   "a": "eur",
    "d": "2027-04-14",
    "e": "2027-04-16",
-   "t": "WFH 2027 Comprehensive Care Summit",
-   "w": "Praga, República Checa (presencial)",
-   "a": "eur",
    "k": "Congreso",
+   "n": "Dos agendas de congresos coinciden en fechas del 14 al 16 de abril de 2027 en Praga. Cumbre sobre atención integral en trastornos hemorrágicos; conviene confirmar en la web de la WFH.",
    "org": "World Federation of Hemophilia (WFH)",
+   "t": "WFH 2027 Comprehensive Care Summit",
    "u": "https://wfh.org/",
-   "n": "Dos agendas de congresos coinciden en fechas del 14 al 16 de abril de 2027 en Praga. Cumbre sobre atención integral en trastornos hemorrágicos; conviene confirmar en la web de la WFH."
+   "w": "Praga, República Checa (presencial)"
   },
   {
    "a": "eur",
