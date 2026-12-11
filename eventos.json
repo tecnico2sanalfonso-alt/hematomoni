@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "updated": "2026-12-10T06:20:00+01:00",
+  "date": "2026-12-11",
+  "updated": "2026-12-11T06:30:00+01:00",
   "items": [
     {
       "a": "esp",
@@ -14,15 +14,15 @@
       "w": "En línea (Campus SETH)"
     },
     {
+      "a": "esp",
       "d": "2026-09-28",
       "e": "2026-12-28",
-      "t": "Curso online Presente y futuro del tratamiento de la hemofilia (edición septiembre 2026)",
-      "w": "En línea (Aula Virtual RFVE)",
-      "a": "esp",
       "k": "Curso online",
+      "n": "Tercera edición de 2026, del 28 de septiembre al 28 de diciembre, dirigida a profesionales de medicina y enfermería. Revisa concentrados de vida media extendida, miméticos del FVIII, rebalanceadores de la hemostasia y terapia génica.",
       "org": "Real Fundación Victoria Eugenia (RFVE), con aval científico de la SETH y la SEHH",
+      "t": "Curso online Presente y futuro del tratamiento de la hemofilia (edición septiembre 2026)",
       "u": "https://seth.es/formacion/presente-y-futuro-tratamiento-hemofilia-2026/",
-      "n": "Tercera edición de 2026, del 28 de septiembre al 28 de diciembre, dirigida a profesionales de medicina y enfermería. Revisa concentrados de vida media extendida, miméticos del FVIII, rebalanceadores de la hemostasia y terapia génica."
+      "w": "En línea (Aula Virtual RFVE)"
     },
     {
       "a": "esp",
@@ -58,17 +58,6 @@
       "w": "En línea"
     },
     {
-      "a": "esp",
-      "d": "2026-12-10",
-      "h": "16:00",
-      "k": "Webinar",
-      "n": "Webinar de 16:00 a 18:15 (hora peninsular) del XVI Curso Internacional de Formación Continuada en Hemofilia y otras Coagulopatías, dirigido a profesionales que atienden coagulopatías congénitas, según la ficha de la SETH.",
-      "org": "Real Fundación Victoria Eugenia (RFVE), con la SETH",
-      "t": "Webinar: Monitorización de nuevas terapias en hemofilia",
-      "u": "https://seth.es/formacion/xvi-curso-internacional-de-formacion-continuada-en-hemofilia-y-otras-coagulopatias/",
-      "w": "En línea"
-    },
-    {
       "a": "eur",
       "d": "2026-12-12",
       "e": "2026-12-15",
@@ -78,6 +67,17 @@
       "t": "ASH Annual Meeting 2026",
       "u": "https://www.hematology.org/meetings/annual-meeting",
       "w": "New Orleans, EE. UU. (y en línea)"
+    },
+    {
+      "d": "2026-12-21",
+      "h": "16:30",
+      "t": "Webinar After ASH LMA 2026 (PETHEMA AML Congress Pills)",
+      "w": "En línea",
+      "a": "esp",
+      "k": "Webinar",
+      "org": "Fundación PETHEMA (grupo de trabajo LMA)",
+      "u": "https://www.fundacionpethema.es/grupo-de-trabajo/LMA",
+      "n": "Webinar en línea de 16:30 a 18:30, moderado por el Dr. Pau Montesinos (Hospital La Fe), sobre las novedades del ASH 2026 en leucemia mieloide aguda. Fecha y horario coinciden en dos resultados de búsqueda; inscripción aún no publicada."
     },
     {
       "a": "esp",
