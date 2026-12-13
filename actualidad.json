@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "updated": "2026-12-12T06:03:01+01:00",
+  "date": "2026-12-13",
+  "updated": "2026-12-13T06:03:41+01:00",
   "regions": {
     "val": [
       {
@@ -12,6 +12,13 @@
       }
     ],
     "esp": [
+      {
+        "t": "ASMD España celebra en la sede de la SEHH una jornada científica sobre el déficit de esfingomielinasa ácida",
+        "s": "Jornada científico-clínica organizada por la asociación de pacientes ASMD España. Se trata de una enfermedad lisosomal hereditaria que afecta a aproximadamente 1 de cada 250.000 personas (unos 40 pacientes en España). Se repasaron los retrasos diagnósticos y la terapia de sustitución enzimática, autorizada en Europa en 2022 y disponible en España desde mediados de 2024; la investigación se orienta a terapia génica y enzimas que alcancen el cerebro. Es una reunión científica, no una novedad regulatoria.",
+        "u": "https://sehh.es/noticias-sehh/asmd-espana-innova-con-una-reunion-cientifica-para-analizar-las-ultimas-investigaciones-y-el-abordaje-clinico-de-esta-enfermedad-lisosomal/",
+        "src": "SEHH",
+        "d": "2026-12-11"
+      },
       {
         "t": "La SEHH y el Grupo de Estudio Latinoamericano de Linfoproliferativos (GELL) firman un convenio de colaboración",
         "s": "Convenio marco (no un programa ya concretado) para promover la formación continuada de los socios, impulsar proyectos de investigación conjuntos en enfermedades linfoproliferativas e intercambiar información científica, mediante cursos, seminarios y conferencias que se definirán en acuerdos específicos. Una comisión con dos representantes de cada entidad hará el seguimiento. La SEHH coorganiza además el V Congreso y IV Cumbre Iberoamericana de Hematología, del 22 al 24 de abril de 2027 en Cartagena de Indias.",
