@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "updated": "2026-12-13T06:03:41+01:00",
+  "date": "2026-12-14",
+  "updated": "2026-12-14T06:03:28+01:00",
   "regions": {
     "val": [
       {
@@ -48,13 +48,6 @@
         "u": "https://ehaweb.org/about-eha/news-updates/how-european-affairs-impacts-car-t-cell-therapy-development-and-access",
         "src": "EHA",
         "d": "2026-11-25"
-      },
-      {
-        "t": "Novedades de la EMA en noviembre: recomendado el genérico Ruxolitinib Krka y nueva indicación de Gazyvaro",
-        "s": "Según el resumen de EHA, el CHMP recomendó la aprobación del genérico Ruxolitinib Krka (mielofibrosis, policitemia vera y enfermedad injerto contra huésped); es una recomendación, pendiente de decisión de la Comisión Europea. También recoge una nueva indicación de Gazyvaro (obinutuzumab), cuyo resumen lo describe para LLC, linfoma folicular y lupus, y una comunicación de seguridad (DHPC) de Caelyx.",
-        "u": "https://ehaweb.org/about-eha/european-affairs/regulatory-affairs-and-scientific-relations/selected-ema-news/selected-ema-news-november-2026",
-        "src": "EHA",
-        "d": "2026-11-23"
       }
     ],
     "mun": []
