@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "updated": "2026-12-14T06:03:28+01:00",
+  "date": "2026-12-15",
+  "updated": "2026-12-15T06:15:00+01:00",
   "regions": {
     "val": [
       {
@@ -12,6 +12,13 @@
       }
     ],
     "esp": [
+      {
+        "t": "In Memoriam: Soledad Woessner i Casas (Barcelona, 1931-2026)",
+        "s": "La SEHH publica el obituario de la Dra. Soledad Woessner, fallecida en Barcelona el 12 de diciembre de 2026, pionera de la citología hematológica en España y fundadora de la Escola de Citologia Hematològica Soledad Woessner-IMAS (Hospital del Mar), que ha impartido 75 cursos. Coautora con Lourdes Florensa de 'La citología óptica en el diagnóstico hematológico' (cinco ediciones); en 1992 fue la primera mujer académica numeraria de la Reial Acadèmia de Medicina de Catalunya.",
+        "u": "https://sehh.es/noticias-sehh/in-memoriam-soledad-woessner-i-casas-barcelona-1931-2026/",
+        "src": "SEHH",
+        "d": "2026-12-14"
+      },
       {
         "t": "ASMD España celebra en la sede de la SEHH una jornada científica sobre el déficit de esfingomielinasa ácida",
         "s": "Jornada científico-clínica organizada por la asociación de pacientes ASMD España. Se trata de una enfermedad lisosomal hereditaria que afecta a aproximadamente 1 de cada 250.000 personas (unos 40 pacientes en España). Se repasaron los retrasos diagnósticos y la terapia de sustitución enzimática, autorizada en Europa en 2022 y disponible en España desde mediados de 2024; la investigación se orienta a terapia génica y enzimas que alcancen el cerebro. Es una reunión científica, no una novedad regulatoria.",
@@ -42,6 +49,13 @@
       }
     ],
     "eur": [
+      {
+        "t": "Entrevista de la EHA a su experto en evaluación de tecnologías sanitarias de la UE, Bernhard Wörmann",
+        "s": "La evaluación clínica conjunta europea (JCA) se aplica desde enero de 2025 a terapias avanzadas y oncológicas; precio y reembolso siguen siendo nacionales. Hasta diciembre de 2026 solo se habían publicado seis informes y ninguno de hematología. Según una encuesta paneuropea de la EHA, el acceso a nuevos fármacos hematológicos en la UE ronda el 60%, con un rango del 20% a más del 90% entre países. Es una entrevista institucional, no una decisión regulatoria.",
+        "u": "https://ehaweb.org/about-eha/news-updates/interview-with-ehas-eu-hta-expert-bernhard-wormann",
+        "src": "EHA",
+        "d": "2026-12-14"
+      },
       {
         "t": "La EHA resume su actividad institucional europea para el desarrollo y el acceso a las terapias CAR-T",
         "s": "Artículo de la EHA sobre su trabajo de incidencia política: financiación europea (Horizon Europe, EU4Health, futura European Biotech Act), reducción de la burocracia en ensayos clínicos ante la revisión del Reglamento de Ensayos Clínicos y defensa de la exención hospitalaria, citando el CAR-T académico del Hospital Clínic de Barcelona. Es un texto institucional, no una decisión regulatoria.",
