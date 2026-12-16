@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "updated": "2026-12-15T05:02:50Z",
+ "date": "2026-12-16",
+ "updated": "2026-12-16T06:30:00+01:00",
  "items": [
   {
    "a": "esp",
@@ -69,17 +69,6 @@
    "w": "En línea"
   },
   {
-   "a": "eur",
-   "d": "2026-12-12",
-   "e": "2026-12-15",
-   "k": "Congreso",
-   "n": "68.ª reunión anual de la ASH, del 12 al 15 de diciembre de 2026 en New Orleans y en línea, según la web oficial de la ASH.",
-   "org": "American Society of Hematology (ASH)",
-   "t": "ASH Annual Meeting 2026",
-   "u": "https://www.hematology.org/meetings/annual-meeting",
-   "w": "New Orleans, EE. UU. (y en línea)"
-  },
-  {
    "a": "esp",
    "d": "2026-12-21",
    "h": "16:30",
@@ -110,6 +99,17 @@
    "t": "Programa de Especialización en Hematología, Curso 3: Hematología Clínica, Neoplasias Mieloides",
    "u": "https://sehh.es/oferta-formativa/curso-3-hematologia-clinica-neoplasias-mieloides/",
    "w": "Ver ficha de la SEHH (programa de especialización con sesiones en el Aula Virtual)"
+  },
+  {
+   "d": "2027-01-13",
+   "h": "17:00",
+   "t": "Secuenciación terapéutica en mieloma múltiple: ¿qué lugar ocupan las terapias no inmunomediadas?",
+   "w": "En línea (virtual)",
+   "a": "esp",
+   "k": "Jornada virtual",
+   "org": "SEHH y FEHH",
+   "u": "https://sehh.es/oferta-formativa/secuenciacion-terapeutica-en-mieloma-multiple-que-lugar-ocupan-las-terapias-no-inmunomediadas/",
+   "n": "Sesión virtual de 17:00 a 18:30 moderada por la Dra. María Victoria Mateos, con inscripción gratuita. Trata la secuenciación en mieloma en recaída y el papel de melflufén."
   },
   {
    "a": "esp",
@@ -188,6 +188,17 @@
    "t": "II Encuentros Interregionales HPN: tercera sesión, nefropatía en HPN",
    "u": "https://sehh.es/oferta-formativa/ii-encuentros-interregionales-hpn/",
    "w": "En línea (virtual)"
+  },
+  {
+   "d": "2027-03-10",
+   "e": "2027-03-13",
+   "t": "Reunión Anual del Grupo Español de Trasplante Hematopoyético y Terapia Celular (GETH-TC)",
+   "w": "Málaga, Hotel Ilunion Málaga (presencial)",
+   "a": "esp",
+   "k": "Congreso",
+   "org": "GETH-TC",
+   "u": "https://sehh.es/agenda/reunion-anual-del-grupo-espanol-de-traplante-hematopoyetico-y-terapia-celular/",
+   "n": "La agenda de la SEHH la sitúa del 10 al 13 de marzo de 2027 en el Hotel Ilunion Málaga, en formato presencial."
   },
   {
    "a": "eur",
@@ -286,6 +297,17 @@
    "t": "EHA-SWG Scientific Meeting on Iron and Erythropoiesis",
    "u": "https://ehaweb.org/connect-network/meetings/eha-swg-scientific-meeting-on-iron-and-erythropoiesis-bridging-molecular-mechanism-and-clinical-practice",
    "w": "Praga, República Checa (presencial)"
+  },
+  {
+   "d": "2027-10-21",
+   "e": "2027-10-23",
+   "t": "LXIX Congreso Nacional SEHH y XLIII Congreso Nacional SETH",
+   "w": "Vigo, Palacio de Congresos Mar de Vigo",
+   "a": "esp",
+   "k": "Congreso",
+   "org": "SEHH y SETH",
+   "u": "https://sehh.es/agenda/lxix-congreso-nacional-sehh-xliii-congreso-nacional-seth/",
+   "n": "Congreso nacional conjunto de hematología y de trombosis y hemostasia, del 21 al 23 de octubre de 2027 en Vigo. La inscripción aún no está abierta."
   },
   {
    "a": "eur",
