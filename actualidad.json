@@ -1,16 +1,8 @@
 {
-  "date": "2026-12-15",
-  "updated": "2026-12-15T06:15:00+01:00",
+  "date": "2026-12-16",
+  "updated": "2026-12-16T06:15:00+01:00",
   "regions": {
-    "val": [
-      {
-        "t": "La SEHH presenta el Manual de Enfermedades del Complemento 2026, coordinado por hematólogos de La Fe",
-        "s": "Coordinado por Santiago Bonanad e Isidro Jarque (Hospital Universitario y Politécnico La Fe, Valencia) y Juan Carlos Vallejo (Hospital de Salamanca): 45 autores y 20 capítulos sobre HPN, enfermedad por crioaglutininas, SHU atípico, diagnóstico de laboratorio y nuevas terapias. Editado por la SEHH con la colaboración de Novartis.",
-        "u": "https://sehh.es/noticias-sehh/un-nuevo-manual-reune-el-conocimiento-sobre-las-enfermedades-del-complemento/",
-        "src": "SEHH",
-        "d": "2026-11-25"
-      }
-    ],
+    "val": [],
     "esp": [
       {
         "t": "In Memoriam: Soledad Woessner i Casas (Barcelona, 1931-2026)",
@@ -55,13 +47,6 @@
         "u": "https://ehaweb.org/about-eha/news-updates/interview-with-ehas-eu-hta-expert-bernhard-wormann",
         "src": "EHA",
         "d": "2026-12-14"
-      },
-      {
-        "t": "La EHA resume su actividad institucional europea para el desarrollo y el acceso a las terapias CAR-T",
-        "s": "Artículo de la EHA sobre su trabajo de incidencia política: financiación europea (Horizon Europe, EU4Health, futura European Biotech Act), reducción de la burocracia en ensayos clínicos ante la revisión del Reglamento de Ensayos Clínicos y defensa de la exención hospitalaria, citando el CAR-T académico del Hospital Clínic de Barcelona. Es un texto institucional, no una decisión regulatoria.",
-        "u": "https://ehaweb.org/about-eha/news-updates/how-european-affairs-impacts-car-t-cell-therapy-development-and-access",
-        "src": "EHA",
-        "d": "2026-11-25"
       }
     ],
     "mun": []
