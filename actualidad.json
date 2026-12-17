@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "updated": "2026-12-16T06:15:00+01:00",
+  "date": "2026-12-17",
+  "updated": "2026-12-17T06:03:54+01:00",
   "regions": {
     "val": [],
     "esp": [
@@ -41,6 +41,20 @@
       }
     ],
     "eur": [
+      {
+        "t": "Mensaje de fin de año de la EHA: balance de 2026",
+        "s": "La presidenta de la EHA, Konstanze Döhner, resume el año: más de 12.600 miembros (más de 3.300 nuevos), siete nuevas guías de práctica clínica publicadas y cinco iniciadas, primera guía orientada a pacientes, récord de 363 candidatos en el European Hematology Exam y 4.731 resúmenes enviados a EHA2026. Es un balance institucional, no una novedad clínica ni regulatoria.",
+        "u": "https://ehaweb.org/about-eha/news-updates/year-end-message-to-the-eha-community",
+        "src": "EHA",
+        "d": "2026-12-16"
+      },
+      {
+        "t": "Reunión de investigación Young EHA / BSH 2027 en Manchester: abstracts hasta el 11 de enero",
+        "s": "La reunión ampliada Young EHA / BSH se celebrará el 17 de abril de 2027 en Manchester, antes del congreso anual de la BSH. Dirigida a investigadores en etapas tempranas en hematología básica o traslacional (no clínica); el plazo de envío de abstracts termina el 11 de enero de 2027 y los aceptados se publicarán en el British Journal of Haematology.",
+        "u": "https://ehaweb.org/about-eha/news-updates/extended-young-eha-bsh-research-meeting-2027",
+        "src": "EHA",
+        "d": "2026-12-16"
+      },
       {
         "t": "Entrevista de la EHA a su experto en evaluación de tecnologías sanitarias de la UE, Bernhard Wörmann",
         "s": "La evaluación clínica conjunta europea (JCA) se aplica desde enero de 2025 a terapias avanzadas y oncológicas; precio y reembolso siguen siendo nacionales. Hasta diciembre de 2026 solo se habían publicado seis informes y ninguno de hematología. Según una encuesta paneuropea de la EHA, el acceso a nuevos fármacos hematológicos en la UE ronda el 60%, con un rango del 20% a más del 90% entre países. Es una entrevista institucional, no una decisión regulatoria.",
