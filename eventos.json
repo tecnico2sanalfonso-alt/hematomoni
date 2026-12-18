@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "updated": "2026-12-17T05:03:29+00:00",
+  "date": "2026-12-18",
+  "updated": "2026-12-18T05:20:00Z",
   "items": [
     {
       "a": "esp",
@@ -223,15 +223,15 @@
       "w": "Niza, Francia (presencial)"
     },
     {
+      "a": "eur",
       "d": "2027-04-11",
       "e": "2027-04-14",
-      "t": "53.ª Reunión Anual de la EBMT (EBMT 2027)",
-      "w": "Rotterdam, Países Bajos, Rotterdam Ahoy (formato híbrido: presencial y virtual)",
-      "a": "eur",
       "k": "Congreso",
+      "n": "Congreso europeo de trasplante hematopoyético y terapia celular del 11 al 14 de abril de 2027 en Rotterdam Ahoy, con opción virtual, según la web oficial de la EBMT y el calendario 2027 de Campus Sanofi.",
       "org": "European Society for Blood and Marrow Transplantation (EBMT)",
+      "t": "53.ª Reunión Anual de la EBMT (EBMT 2027)",
       "u": "https://www.ebmt.org/annual-meeting",
-      "n": "Congreso europeo de trasplante hematopoyético y terapia celular del 11 al 14 de abril de 2027 en Rotterdam Ahoy, con opción virtual, según la web oficial de la EBMT y el calendario 2027 de Campus Sanofi."
+      "w": "Rotterdam, Países Bajos, Rotterdam Ahoy (formato híbrido: presencial y virtual)"
     },
     {
       "a": "eur",
