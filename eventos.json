@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "updated": "2026-12-18T05:20:00Z",
+  "date": "2026-12-19",
+  "updated": "2026-12-19T05:03:02+00:00",
   "items": [
     {
       "a": "esp",
@@ -135,6 +135,17 @@
       "w": "En línea"
     },
     {
+      "d": "2027-01-28",
+      "e": "2027-01-30",
+      "t": "4th APTH Scientific Meeting on Thrombosis and Haemostasis",
+      "w": "Formato híbrido (presencial y en línea); sede no indicada en las fichas consultadas",
+      "a": "eur",
+      "k": "Reunión científica",
+      "org": "APTH, con difusión de la SETH y la ISTH",
+      "u": "https://seth.es/evento/4th-apth-scientific-meeting-on-thrombosis-and-haemostasis/",
+      "n": "La agenda de la SETH la anuncia del 28 al 30 de enero de 2027 en formato presencial y en línea; el calendario de la ISTH recoge las mismas fechas como taller educativo conjunto APTH-ISTH."
+    },
+    {
       "a": "eur",
       "d": "2027-02-02",
       "e": "2027-02-05",
@@ -155,6 +166,17 @@
       "t": "EHA-EBMT 9th European CAR T-cell Meeting",
       "u": "https://ehaweb.org/connect-network/meetings/eha-ebmt-9th-european-car-t-cell-meeting",
       "w": "Lisboa, Portugal (presencial)"
+    },
+    {
+      "d": "2027-02-09",
+      "e": "2027-02-12",
+      "t": "XXI Reunión Anual de la Asociación Valenciana de Hematología y Hemoterapia (AVHH)",
+      "w": "Valencia (sede por confirmar)",
+      "a": "val",
+      "k": "Reunión anual",
+      "org": "Asociación Valenciana de Hematología y Hemoterapia (AVHH)",
+      "u": "https://pro.campus.sanofi/es/mieloma-multiple/eventos/calendario-congresos-eventos-mieloma-multiple-2027",
+      "n": "El calendario 2027 de Campus Sanofi la sitúa en Valencia del 9 al 12 de febrero de 2027, con enlace a congresoavhh.org. Aún no figura en avhh.org: conviene confirmar fechas y sede."
     },
     {
       "a": "esp",
