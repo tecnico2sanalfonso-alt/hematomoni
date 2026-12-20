@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "updated": "2026-12-19T05:03:02+00:00",
+  "date": "2026-12-20",
+  "updated": "2026-12-20T05:03:09+00:00",
   "items": [
     {
       "a": "esp",
@@ -135,15 +135,15 @@
       "w": "En línea"
     },
     {
+      "a": "eur",
       "d": "2027-01-28",
       "e": "2027-01-30",
-      "t": "4th APTH Scientific Meeting on Thrombosis and Haemostasis",
-      "w": "Formato híbrido (presencial y en línea); sede no indicada en las fichas consultadas",
-      "a": "eur",
       "k": "Reunión científica",
+      "n": "La agenda de la SETH la anuncia del 28 al 30 de enero de 2027 en formato presencial y en línea; el calendario de la ISTH recoge las mismas fechas como taller educativo conjunto APTH-ISTH.",
       "org": "APTH, con difusión de la SETH y la ISTH",
+      "t": "4th APTH Scientific Meeting on Thrombosis and Haemostasis",
       "u": "https://seth.es/evento/4th-apth-scientific-meeting-on-thrombosis-and-haemostasis/",
-      "n": "La agenda de la SETH la anuncia del 28 al 30 de enero de 2027 en formato presencial y en línea; el calendario de la ISTH recoge las mismas fechas como taller educativo conjunto APTH-ISTH."
+      "w": "Formato híbrido (presencial y en línea); sede no indicada en las fichas consultadas"
     },
     {
       "a": "eur",
@@ -168,15 +168,15 @@
       "w": "Lisboa, Portugal (presencial)"
     },
     {
+      "a": "val",
       "d": "2027-02-09",
       "e": "2027-02-12",
-      "t": "XXI Reunión Anual de la Asociación Valenciana de Hematología y Hemoterapia (AVHH)",
-      "w": "Valencia (sede por confirmar)",
-      "a": "val",
       "k": "Reunión anual",
+      "n": "El calendario 2027 de Campus Sanofi la sitúa en Valencia del 9 al 12 de febrero de 2027, con enlace a congresoavhh.org. Aún no figura en avhh.org: conviene confirmar fechas y sede.",
       "org": "Asociación Valenciana de Hematología y Hemoterapia (AVHH)",
+      "t": "XXI Reunión Anual de la Asociación Valenciana de Hematología y Hemoterapia (AVHH)",
       "u": "https://pro.campus.sanofi/es/mieloma-multiple/eventos/calendario-congresos-eventos-mieloma-multiple-2027",
-      "n": "El calendario 2027 de Campus Sanofi la sitúa en Valencia del 9 al 12 de febrero de 2027, con enlace a congresoavhh.org. Aún no figura en avhh.org: conviene confirmar fechas y sede."
+      "w": "Valencia (sede por confirmar)"
     },
     {
       "a": "esp",
@@ -276,6 +276,17 @@
       "t": "EHA Topics-in-Focus Preceptorship on Hemoglobinopathies",
       "u": "https://ehaweb.org/connect-network/meetings/eha-topics-in-focus-preceptorship-on-hemoglobinopathies",
       "w": "Verona, Italia (presencial)"
+    },
+    {
+      "d": "2027-05-06",
+      "e": "2027-05-07",
+      "t": "XI Reunión de Hemostasia, Medicina Transfusional y Fluidoterapia (SEDAR 2027)",
+      "w": "Madrid, Hotel Chamartín The One (presencial)",
+      "a": "esp",
+      "k": "Reunión",
+      "org": "Sección de Hemostasia, Medicina Transfusional y Fluidoterapia de la SEDAR (secretaría técnica Sanicongress)",
+      "u": "https://sedarhemostasia2027.com/",
+      "n": "Reunión de la sección de hemostasia de la SEDAR los días 6 y 7 de mayo de 2027 en Madrid, con curso de hemorragia obstétrica masiva y talleres de test viscoelásticos. Envío de comunicaciones hasta el 21 de marzo de 2027."
     },
     {
       "a": "val",
