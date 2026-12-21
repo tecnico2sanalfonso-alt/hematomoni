@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "updated": "2026-12-20T06:04:00+01:00",
+  "date": "2026-12-21",
+  "updated": "2026-12-21T06:15:00+01:00",
   "regions": {
     "val": [],
     "esp": [
@@ -31,13 +31,6 @@
         "u": "https://sehh.es/noticias-sehh/nueva-guia-practica-para-la-reincorporacion-al-trabajo-tras-un-tratamiento-hematooncologico/",
         "src": "SEHH",
         "d": "2026-12-01"
-      },
-      {
-        "t": "Armando López Guillermo defiende en el precongreso de GEPAC el modelo de las terapias CAR-T en hematología",
-        "s": "En el XXI Congreso Iberoamericano de Pacientes con Cáncer (GEPAC, Madrid), el presidente de la SEHH afirmó que una buena proporción de pacientes tratados con CAR-T se curan, que España lidera Europa en número de casos y resultados y que los resultados en vida real son comparables a los de los ensayos. Recordó que las indicaciones aprobadas y financiadas se dirigen a pacientes que no responden a primera línea o recaen muy pronto. Es una declaración institucional, no un estudio.",
-        "u": "https://sehh.es/noticias-sehh/armando-lopez-guillermo-defiende-en-el-precongreso-gepac-el-modelo-de-exito-de-las-terapias-car-t-en-hematologia/",
-        "src": "SEHH",
-        "d": "2026-11-30"
       }
     ],
     "eur": [
