@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "updated": "2026-12-22T06:02:35+01:00",
+  "date": "2026-12-23",
+  "updated": "2026-12-23T06:02:52+01:00",
   "regions": {
     "val": [],
     "esp": [
@@ -27,6 +27,13 @@
       }
     ],
     "eur": [
+      {
+        "t": "Guía de la EHA sobre resultados comunicados por el paciente en ensayos de neoplasias mieloproliferativas Ph negativas",
+        "s": "La EHA incorpora a su web (16 de diciembre) la guía para el uso y la comunicación de los resultados percibidos por el paciente (PRO) en ensayos clínicos de neoplasias mieloproliferativas clásicas cromosoma Filadelfia negativas, firmada por Oliva, Ionova, Sobas, Loeffelhardt, Laane y Salek. La guía lleva fecha de publicación del 16 de noviembre de 2026; el texto completo se enlaza en HemaSphere.",
+        "u": "https://ehaweb.org/clinical-practice/guidelines-by-areas-of-disease/eha-guidelines-for-the-use-and-reporting-of-patient-reported-outcomes-in-clinical-trials-of-classical-philadelphia-chromosome-negative-myeloproliferative-neoplasms",
+        "src": "EHA",
+        "d": "2026-12-16"
+      },
       {
         "t": "Mensaje de fin de año de la EHA: balance de 2026",
         "s": "La presidenta de la EHA, Konstanze Döhner, resume el año: más de 12.600 miembros (más de 3.300 nuevos), siete nuevas guías de práctica clínica publicadas y cinco iniciadas, primera guía orientada a pacientes, récord de 363 candidatos en el European Hematology Exam y 4.731 resúmenes enviados a EHA2026. Es un balance institucional, no una novedad clínica ni regulatoria.",
