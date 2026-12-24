@@ -1,9 +1,23 @@
 {
-  "date": "2026-12-23",
-  "updated": "2026-12-23T06:02:52+01:00",
+  "date": "2026-12-24",
+  "updated": "2026-12-24T06:03:32+01:00",
   "regions": {
     "val": [],
     "esp": [
+      {
+        "t": "La SEHH presenta un chatbot de cardio-oncología en hematología dentro de HematoBot",
+        "s": "La SEHH publica un vídeo en el que Raúl Córdoba, coordinador de su Comisión de Transformación Digital, explica el nuevo chatbot de cardio-oncología en hematología, basado en agentes de inteligencia artificial y pensado como apoyo a la práctica clínica. HematoBot es de acceso exclusivo para socios de la SEHH.",
+        "u": "https://sehh.es/hemotube/hematobot-conoce-el-nuevo-chatbot-de-cardio-oncologia-en-hematologia/",
+        "src": "SEHH",
+        "d": "2026-12-23"
+      },
+      {
+        "t": "Marta Morado, directora médica de la SEHH, elegida secretaria general de FACME",
+        "s": "La Federación de Asociaciones Científico Médicas Españolas agrupa a 46 sociedades y representa a más de 134.000 médicos especialistas. La nueva Junta Directiva, presidida por Andrés Íñiguez Romo (SEC), estará en el cargo dos años. Es un nombramiento institucional, no una novedad clínica.",
+        "u": "https://sehh.es/noticias-sehh/marta-morado-elegida-como-nueva-secretaria-general-de-la-federacion-de-asociaciones-cientifico-medicas-espanolas-facme/",
+        "src": "SEHH",
+        "d": "2026-12-23"
+      },
       {
         "t": "In Memoriam: Soledad Woessner i Casas (Barcelona, 1931-2026)",
         "s": "La SEHH publica el obituario de la Dra. Soledad Woessner, fallecida en Barcelona el 12 de diciembre de 2026, pionera de la citología hematológica en España y fundadora de la Escola de Citologia Hematològica Soledad Woessner-IMAS (Hospital del Mar), que ha impartido 75 cursos. Coautora con Lourdes Florensa de 'La citología óptica en el diagnóstico hematológico' (cinco ediciones); en 1992 fue la primera mujer académica numeraria de la Reial Acadèmia de Medicina de Catalunya.",
@@ -17,13 +31,6 @@
         "u": "https://sehh.es/noticias-sehh/asmd-espana-innova-con-una-reunion-cientifica-para-analizar-las-ultimas-investigaciones-y-el-abordaje-clinico-de-esta-enfermedad-lisosomal/",
         "src": "SEHH",
         "d": "2026-12-11"
-      },
-      {
-        "t": "La SEHH y el Grupo de Estudio Latinoamericano de Linfoproliferativos (GELL) firman un convenio de colaboración",
-        "s": "Convenio marco (no un programa ya concretado) para promover la formación continuada de los socios, impulsar proyectos de investigación conjuntos en enfermedades linfoproliferativas e intercambiar información científica, mediante cursos, seminarios y conferencias que se definirán en acuerdos específicos. Una comisión con dos representantes de cada entidad hará el seguimiento. La SEHH coorganiza además el V Congreso y IV Cumbre Iberoamericana de Hematología, del 22 al 24 de abril de 2027 en Cartagena de Indias.",
-        "u": "https://sehh.es/noticias-sehh/la-sehh-y-el-gell-firman-un-convenio-para-promover-la-formacion-continuada-de-sus-socios/",
-        "src": "SEHH",
-        "d": "2026-12-03"
       }
     ],
     "eur": [
