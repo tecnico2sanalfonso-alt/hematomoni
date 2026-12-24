@@ -1,6 +1,6 @@
 {
- "date": "2026-12-23",
- "updated": "2026-12-23T06:03:06+01:00",
+ "date": "2026-12-24",
+ "updated": "2026-12-24T06:03:16+01:00",
  "items": [
   {
    "a": "esp",
@@ -12,17 +12,6 @@
    "t": "Curso Situaciones Especiales en Trombosis (6.ª edición), SETH Campus 2026",
    "u": "https://seth.es/seth-campus-2026/",
    "w": "En línea (Campus SETH)"
-  },
-  {
-   "a": "esp",
-   "d": "2026-09-28",
-   "e": "2026-12-28",
-   "k": "Curso online",
-   "n": "Tercera edición de 2026, del 28 de septiembre al 28 de diciembre, dirigida a profesionales de medicina y enfermería. Revisa concentrados de vida media extendida, miméticos del FVIII, rebalanceadores de la hemostasia y terapia génica.",
-   "org": "Real Fundación Victoria Eugenia (RFVE), con aval científico de la SETH y la SEHH",
-   "t": "Curso online Presente y futuro del tratamiento de la hemofilia (edición septiembre 2026)",
-   "u": "https://seth.es/formacion/presente-y-futuro-tratamiento-hemofilia-2026/",
-   "w": "En línea (Aula Virtual RFVE)"
   },
   {
    "a": "esp",
@@ -112,6 +101,17 @@
    "t": "PostASH 2027: conclusiones de la 68.ª reunión anual de la ASH",
    "u": "https://sehh.es/oferta-formativa/reunion-nacional-de-conclusiones-68th-ash-annual-meeting-and-exposition/",
    "w": "Córdoba, Palacio de Congresos (formato híbrido)"
+  },
+  {
+   "d": "2027-01-19",
+   "h": "16:00",
+   "t": "Webinar Actualización sobre las herramientas digitales de apoyo al seguimiento del paciente con hemofilia",
+   "w": "En línea",
+   "a": "esp",
+   "k": "Webinar",
+   "org": "Anunciado en la agenda de la SETH (organizador por confirmar)",
+   "u": "https://seth.es/eventos/",
+   "n": "La agenda de la SETH lo anuncia para el 19 de enero de 2027, de 16:00 a 17:00, en línea. Ponentes, organizador e inscripción aún por confirmar en la web de la SETH."
   },
   {
    "d": "2027-01-21",
