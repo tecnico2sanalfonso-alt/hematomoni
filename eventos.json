@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "updated": "2026-12-24T06:03:16+01:00",
+ "date": "2026-12-25",
+ "updated": "2026-12-25T06:03:33+01:00",
  "items": [
   {
    "a": "esp",
@@ -72,7 +72,7 @@
    "a": "esp",
    "d": "2027-01-12",
    "k": "Curso",
-   "n": "Sesión de 16:00 a 18:00 sobre síndromes mielodisplásicos y leucemias secundarias, con participación de la Dra. Elvira Mora (Hospital La Fe). Precio general de 195 euros, gratuito con solicitud de beca; conviene confirmar con la SEHH si puede seguirse en línea.",
+   "n": "Sesión de 16:00 a 18:00 sobre síndromes mielodisplásicos y leucemias secundarias, con participación de la Dra. Elvira Mora (Hospital La Fe). La ficha la marca solo para socios de la SEHH: 195 euros, gratuita con solicitud de beca; conviene confirmar si puede seguirse en línea.",
    "org": "SEHH",
    "t": "Programa de Especialización en Hematología, Curso 3: Hematología Clínica, Neoplasias Mieloides",
    "u": "https://sehh.es/oferta-formativa/curso-3-hematologia-clinica-neoplasias-mieloides/",
@@ -179,6 +179,17 @@
    "n": "La web de GELTAMO lo anuncia para el 28 de enero. Horario e inscripción aún no localizados; sus webinars se publican en la sede virtual del grupo."
   },
   {
+   "d": "2027-02-01",
+   "e": "2027-05-30",
+   "t": "Campus Neodiadhema 2026-2027, Curso 5: Desórdenes hemostáticos adquiridos. Hemorragia crítica",
+   "w": "En línea",
+   "a": "esp",
+   "k": "Curso en línea",
+   "org": "Campus Neodiadhema, gestionado por FEUGA",
+   "u": "https://www.feuga.es/cursos/campus-neodiadhema-2026-2027-curso-5-desordenes-hemostaticos-adquiridos-hemorragia-critica/",
+   "n": "Curso en línea de 60 horas y 240 euros, del 1 de febrero al 30 de mayo de 2027 según FEUGA. Los residentes pueden cursarlo, aunque sin créditos de formación continuada; plazo de matrícula por confirmar."
+  },
+  {
    "a": "eur",
    "d": "2027-02-02",
    "e": "2027-02-05",
@@ -210,6 +221,16 @@
    "t": "XXI Reunión Anual de la Asociación Valenciana de Hematología y Hemoterapia (AVHH)",
    "u": "https://pro.campus.sanofi/es/mieloma-multiple/eventos/calendario-congresos-eventos-mieloma-multiple-2027",
    "w": "Valencia (sede por confirmar)"
+  },
+  {
+   "d": "2027-02-12",
+   "t": "XIII Workshop de Hematogeriatría del GEHEG",
+   "w": "Madrid, sede de la SEHH",
+   "a": "esp",
+   "k": "Workshop",
+   "org": "Grupo Español de Hematogeriatría (GEHEG)",
+   "u": "https://www.geheg.net/reuniones/",
+   "n": "La web del GEHEG y el calendario 2027 de Campus Sanofi coinciden en el 12 de febrero de 2027 en Madrid. Programa preliminar descargable en la página del grupo; horario e inscripción por confirmar."
   },
   {
    "d": "2027-02-18",
@@ -323,17 +344,6 @@
   },
   {
    "a": "eur",
-   "d": "2027-04-08",
-   "e": "2027-04-10",
-   "k": "Reunión científica",
-   "n": "Reunión científica presencial del 8 al 10 de abril de 2027 en Niza, según el calendario de reuniones de la EHA.",
-   "org": "European Hematology Association (EHA)",
-   "t": "EHA-SWG Scientific Meeting on Integrated Diagnostics and Implementation Science in Hematological Malignancies",
-   "u": "https://ehaweb.org/connect-network/meetings/eha-swg-scientific-meeting-on-integrated-diagnostics-and-implementation-science-in-hematological-malignancies",
-   "w": "Niza, Francia (presencial)"
-  },
-  {
-   "a": "eur",
    "d": "2027-04-11",
    "e": "2027-04-14",
    "k": "Congreso",
@@ -353,17 +363,6 @@
    "t": "WFH 2027 Comprehensive Care Summit",
    "u": "https://wfh.org/",
    "w": "Praga, República Checa (presencial)"
-  },
-  {
-   "a": "eur",
-   "d": "2027-04-26",
-   "e": "2027-04-28",
-   "k": "Preceptorship",
-   "n": "Formación presencial sobre hemoglobinopatías, del diagnóstico y la prevención al manejo personalizado, del 26 al 28 de abril de 2027 en Verona, según el calendario de la EHA.",
-   "org": "European Hematology Association (EHA)",
-   "t": "EHA Topics-in-Focus Preceptorship on Hemoglobinopathies",
-   "u": "https://ehaweb.org/connect-network/meetings/eha-topics-in-focus-preceptorship-on-hemoglobinopathies",
-   "w": "Verona, Italia (presencial)"
   },
   {
    "a": "esp",
