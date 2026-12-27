@@ -1,8 +1,16 @@
 {
-  "date": "2026-12-26",
-  "updated": "2026-12-26T06:03:11+01:00",
+  "date": "2026-12-27",
+  "updated": "2026-12-27T06:03:42+01:00",
   "regions": {
-    "val": [],
+    "val": [
+      {
+        "t": "Manual de Enfermedades del Complemento 2026, coordinado por hematólogos de La Fe",
+        "s": "La SEHH incorpora a su web el manual coordinado por Santiago Bonanad e Isidro Jarque (Hospital La Fe, Valencia) y Juan Carlos Vallejo (Salamanca), presentado en noviembre: 45 autores y 20 capítulos. Incluye la hemoglobinuria paroxística nocturna, la enfermedad por crioaglutininas y el síndrome urémico hemolítico atípico. Editado con la colaboración de Novartis; el documento requiere iniciar sesión.",
+        "u": "https://sehh.es/publicaciones/manual-de-del-enfermedades-complemento-2026/",
+        "src": "SEHH",
+        "d": "2026-12-15"
+      }
+    ],
     "esp": [
       {
         "t": "La SEHH presenta un chatbot de cardio-oncología en hematología dentro de HematoBot",
@@ -17,6 +25,13 @@
         "u": "https://sehh.es/noticias-sehh/marta-morado-elegida-como-nueva-secretaria-general-de-la-federacion-de-asociaciones-cientifico-medicas-espanolas-facme/",
         "src": "SEHH",
         "d": "2026-12-23"
+      },
+      {
+        "t": "Informe de posición de la SEHH: teclistamab con daratumumab en mieloma desde la primera recaída",
+        "s": "La SEHH considera justificada su disponibilidad y financiación en España a partir de la primera recaída. En MajesTEC-3 (fase III), la SLP a 36 meses fue del 83,4% frente al 29,7% con DPd/DVd (HR 0,17); la evidencia es limitada en refractarios a anti-CD38 y el riesgo infeccioso es el principal reto. La Comisión Europea aprobó la combinación el 21 de agosto de 2026. Es una recomendación, no una decisión de financiación. El informe se publicó en noviembre y se volvió a enlazar el 18 de diciembre en una ficha titulada 'teclistamab en monoterapia'.",
+        "u": "https://sehh.es/wp-content/uploads/2026/12/Informe-de-Posicion-SEHH_TecDara.pdf",
+        "src": "SEHH",
+        "d": "2026-12-18"
       },
       {
         "t": "In Memoriam: Soledad Woessner i Casas (Barcelona, 1931-2026)",
