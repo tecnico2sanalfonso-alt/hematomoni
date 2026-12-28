@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "updated": "2026-12-27T06:03:42+01:00",
+  "date": "2026-12-28",
+  "updated": "2026-12-28T06:03:17+01:00",
   "regions": {
     "val": [
       {
@@ -32,6 +32,13 @@
         "u": "https://sehh.es/wp-content/uploads/2026/12/Informe-de-Posicion-SEHH_TecDara.pdf",
         "src": "SEHH",
         "d": "2026-12-18"
+      },
+      {
+        "t": "El congreso nacional SEHH-SETH de 2027 se celebrará en Vigo del 21 al 23 de octubre",
+        "s": "La SEHH incorpora a su agenda el LXIX Congreso Nacional de la SEHH y XLIII Congreso Nacional de la SETH, del 21 al 23 de octubre de 2027 en el Palacio de Congresos Mar de Vigo. La inscripción todavía no está disponible. Es un anuncio de agenda, no una novedad clínica.",
+        "u": "https://sehh.es/agenda/lxix-congreso-nacional-sehh-xliii-congreso-nacional-seth/",
+        "src": "SEHH",
+        "d": "2026-12-15"
       },
       {
         "t": "In Memoriam: Soledad Woessner i Casas (Barcelona, 1931-2026)",
