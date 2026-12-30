@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "updated": "2026-12-29T06:02:56+01:00",
+  "date": "2026-12-30",
+  "updated": "2026-12-30T06:04:18+01:00",
   "regions": {
     "val": [
       {
@@ -12,6 +12,13 @@
       }
     ],
     "esp": [
+      {
+        "t": "Conclusiones de ASH 2026 en Córdoba (14-15 de enero): inscripción hasta el 8 de enero",
+        "s": "La SEHH celebra la Reunión Nacional de Conclusiones del 68.º congreso de la ASH los días 14 y 15 de enero de 2027 en el Palacio de Congresos de Córdoba, en formato híbrido. La inscripción cierra el 8 de enero o antes si se completa el aforo (máximo 1.400 personas); la cuota es de 390 euros para socios y 500 euros para no socios, con acceso en diferido durante tres meses. Es un anuncio de agenda; la ficha no indica su fecha de publicación y la que se muestra aquí es la de consulta.",
+        "u": "https://sehh.es/oferta-formativa/reunion-nacional-de-conclusiones-68th-ash-annual-meeting-and-exposition/",
+        "src": "SEHH",
+        "d": "2026-12-30"
+      },
       {
         "t": "La SEHH presenta un chatbot de cardio-oncología en hematología dentro de HematoBot",
         "s": "La SEHH publica un vídeo en el que Raúl Córdoba, coordinador de su Comisión de Transformación Digital, explica el nuevo chatbot de cardio-oncología en hematología, basado en agentes de inteligencia artificial y pensado como apoyo a la práctica clínica. HematoBot es de acceso exclusivo para socios de la SEHH.",
@@ -27,6 +34,13 @@
         "d": "2026-12-23"
       },
       {
+        "t": "SOHO Spain 2027 se celebrará en Madrid el 18 y 19 de febrero",
+        "s": "La SEHH incorpora a su agenda la reunión SOHO Spain 2027, el 18 y 19 de febrero de 2027 en el Hotel NH Collection Madrid Eurobuilding, en formato híbrido. El programa detallado está pendiente de confirmar. Es un anuncio de agenda, no una novedad clínica.",
+        "u": "https://sehh.es/agenda/soho-spain-2027/",
+        "src": "SEHH",
+        "d": "2026-12-21"
+      },
+      {
         "t": "Informe de posición de la SEHH: teclistamab con daratumumab en mieloma desde la primera recaída",
         "s": "La SEHH considera justificada su disponibilidad y financiación en España a partir de la primera recaída. En MajesTEC-3 (fase III), la SLP a 36 meses fue del 83,4% frente al 29,7% con DPd/DVd (HR 0,17); la evidencia es limitada en refractarios a anti-CD38 y el riesgo infeccioso es el principal reto. La Comisión Europea aprobó la combinación el 21 de agosto de 2026. Es una recomendación, no una decisión de financiación. El informe se publicó en noviembre y se volvió a enlazar el 18 de diciembre en una ficha titulada 'teclistamab en monoterapia'.",
         "u": "https://sehh.es/wp-content/uploads/2026/12/Informe-de-Posicion-SEHH_TecDara.pdf",
@@ -39,20 +53,6 @@
         "u": "https://sehh.es/agenda/lxix-congreso-nacional-sehh-xliii-congreso-nacional-seth/",
         "src": "SEHH",
         "d": "2026-12-15"
-      },
-      {
-        "t": "In Memoriam: Soledad Woessner i Casas (Barcelona, 1931-2026)",
-        "s": "La SEHH publica el obituario de la Dra. Soledad Woessner, fallecida en Barcelona el 12 de diciembre de 2026, pionera de la citología hematológica en España y fundadora de la Escola de Citologia Hematològica Soledad Woessner-IMAS (Hospital del Mar), que ha impartido 75 cursos. Coautora con Lourdes Florensa de 'La citología óptica en el diagnóstico hematológico' (cinco ediciones); en 1992 fue la primera mujer académica numeraria de la Reial Acadèmia de Medicina de Catalunya.",
-        "u": "https://sehh.es/noticias-sehh/in-memoriam-soledad-woessner-i-casas-barcelona-1931-2026/",
-        "src": "SEHH",
-        "d": "2026-12-14"
-      },
-      {
-        "t": "ASMD España celebra en la sede de la SEHH una jornada científica sobre el déficit de esfingomielinasa ácida",
-        "s": "Jornada científico-clínica organizada por la asociación de pacientes ASMD España. Se trata de una enfermedad lisosomal hereditaria que afecta a aproximadamente 1 de cada 250.000 personas (unos 40 pacientes en España). Se repasaron los retrasos diagnósticos y la terapia de sustitución enzimática, autorizada en Europa en 2022 y disponible en España desde mediados de 2024; la investigación se orienta a terapia génica y enzimas que alcancen el cerebro. Es una reunión científica, no una novedad regulatoria.",
-        "u": "https://sehh.es/noticias-sehh/asmd-espana-innova-con-una-reunion-cientifica-para-analizar-las-ultimas-investigaciones-y-el-abordaje-clinico-de-esta-enfermedad-lisosomal/",
-        "src": "SEHH",
-        "d": "2026-12-11"
       }
     ],
     "eur": [
