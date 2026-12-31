@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "updated": "2026-12-30T06:03:05+01:00",
+ "date": "2026-12-31",
+ "updated": "2026-12-31T06:03:55+01:00",
  "items": [
   {
    "a": "esp",
@@ -190,6 +190,17 @@
    "n": "Curso en línea de 60 horas y 240 euros, del 1 de febrero al 30 de mayo de 2027 según FEUGA. Los residentes pueden cursarlo, aunque sin créditos de formación continuada; plazo de matrícula por confirmar."
   },
   {
+   "d": "2027-02-01",
+   "e": "2027-02-03",
+   "t": "XIII Curso Taller de Inmunohematología de la SETS",
+   "w": "Valencia, Ilustre Colegio Oficial de Médicos (Sala Chuliá Campos), presencial",
+   "a": "val",
+   "k": "Curso",
+   "org": "Sociedad Española de Transfusión Sanguínea y Terapia Celular (SETS)",
+   "u": "https://www.sets.es/index.php/formacion/cursos-organizados-por-la-sets",
+   "n": "Según el programa preliminar, del 1 al 3 de febrero de 2027 con 80 plazas; trata discrepancias ABO, RhD, paneles de anticuerpos y pruebas pretransfusionales. Cuota de 400 euros para socios de la SETS y 550 euros para no socios; conviene confirmar si quedan plazas."
+  },
+  {
    "a": "eur",
    "d": "2027-02-02",
    "e": "2027-02-05",
@@ -199,17 +210,6 @@
    "t": "20th EAHAD Annual Congress (EAHAD 2027)",
    "u": "https://eahadcongress.com/",
    "w": "Bruselas, Bélgica (presencial)"
-  },
-  {
-   "a": "eur",
-   "d": "2027-02-04",
-   "e": "2027-02-06",
-   "k": "Congreso",
-   "n": "Reunión europea sobre terapia CAR-T del 4 al 6 de febrero de 2027 en Lisboa, según el calendario de reuniones de la EHA.",
-   "org": "EHA y EBMT",
-   "t": "EHA-EBMT 9th European CAR T-cell Meeting",
-   "u": "https://ehaweb.org/connect-network/meetings/eha-ebmt-9th-european-car-t-cell-meeting",
-   "w": "Lisboa, Portugal (presencial)"
   },
   {
    "a": "val",
@@ -333,17 +333,6 @@
   },
   {
    "a": "eur",
-   "d": "2027-03-22",
-   "e": "2027-03-25",
-   "k": "Congreso",
-   "n": "Reunión de la EHA del 22 al 25 de marzo de 2027 en Malta, según el calendario de reuniones de la EHA.",
-   "org": "European Hematology Association (EHA)",
-   "t": "EHA ReCon 2027",
-   "u": "https://ehaweb.org/connect-network/meetings/eha-recon-2027",
-   "w": "St. Paul's Bay, Malta (presencial)"
-  },
-  {
-   "a": "eur",
    "d": "2027-04-11",
    "e": "2027-04-14",
    "k": "Congreso",
@@ -395,6 +384,17 @@
    "t": "XI Reunión Anual GEMFIN",
    "u": "https://www.gemfin.org/agenda-2027/",
    "w": "Valencia, Museo de las Ciencias Príncipe Felipe"
+  },
+  {
+   "d": "2027-05-26",
+   "e": "2027-05-28",
+   "t": "36.º Congreso Nacional de la SETS",
+   "w": "Zaragoza, Auditorio de Zaragoza Princesa Leonor",
+   "a": "esp",
+   "k": "Congreso",
+   "org": "Sociedad Española de Transfusión Sanguínea y Terapia Celular (SETS)",
+   "u": "https://www.congresosets.com/",
+   "n": "Congreso nacional de transfusión sanguínea y terapia celular, del 26 al 28 de mayo de 2027 según la web oficial del congreso."
   },
   {
    "a": "esp",
