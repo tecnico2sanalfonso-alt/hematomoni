@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "updated": "2026-12-31T06:03:24+01:00",
+  "date": "2027-01-01",
+  "updated": "2027-01-01T06:03:41+01:00",
   "regions": {
     "val": [
       {
@@ -17,7 +17,14 @@
         "s": "La SEHH celebra la Reunión Nacional de Conclusiones del 68.º congreso de la ASH los días 14 y 15 de enero de 2027 en el Palacio de Congresos de Córdoba, en formato híbrido. La inscripción cierra el 8 de enero o antes si se completa el aforo (máximo 1.400 personas); la cuota es de 390 euros para socios y 500 euros para no socios, con acceso en diferido durante tres meses. Es un anuncio de agenda; la ficha no indica su fecha de publicación y la que se muestra aquí es la de consulta.",
         "u": "https://sehh.es/oferta-formativa/reunion-nacional-de-conclusiones-68th-ash-annual-meeting-and-exposition/",
         "src": "SEHH",
-        "d": "2026-12-31"
+        "d": "2027-01-01"
+      },
+      {
+        "t": "Jornada virtual gratuita sobre secuenciación terapéutica en mieloma múltiple, el 13 de enero",
+        "s": "La SEHH organiza el 13 de enero de 2027, de 17:00 a 18:30 h, una jornada virtual moderada por María Victoria Mateos (Salamanca) sobre las terapias no inmunomediadas en mieloma: secuenciación en recaída o refractario, recomendaciones de la European Myeloma Network y papel de melflufén. La inscripción es gratuita. Es un anuncio de agenda; la ficha no indica su fecha de publicación y la que se muestra aquí es la de consulta.",
+        "u": "https://sehh.es/oferta-formativa/secuenciacion-terapeutica-en-mieloma-multiple-que-lugar-ocupan-las-terapias-no-inmunomediadas/",
+        "src": "SEHH",
+        "d": "2027-01-01"
       },
       {
         "t": "La SEHH presenta un chatbot de cardio-oncología en hematología dentro de HematoBot",
@@ -46,13 +53,6 @@
         "u": "https://sehh.es/wp-content/uploads/2026/12/Informe-de-Posicion-SEHH_TecDara.pdf",
         "src": "SEHH",
         "d": "2026-12-18"
-      },
-      {
-        "t": "El congreso nacional SEHH-SETH de 2027 se celebrará en Vigo del 21 al 23 de octubre",
-        "s": "La SEHH incorpora a su agenda el LXIX Congreso Nacional de la SEHH y XLIII Congreso Nacional de la SETH, del 21 al 23 de octubre de 2027 en el Palacio de Congresos Mar de Vigo. La inscripción todavía no está disponible. Es un anuncio de agenda, no una novedad clínica.",
-        "u": "https://sehh.es/agenda/lxix-congreso-nacional-sehh-xliii-congreso-nacional-seth/",
-        "src": "SEHH",
-        "d": "2026-12-15"
       }
     ],
     "eur": [
