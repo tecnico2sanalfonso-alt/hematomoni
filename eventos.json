@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "updated": "2026-12-31T06:03:55+01:00",
+ "date": "2027-01-01",
+ "updated": "2027-01-01T06:04:25+01:00",
  "items": [
   {
    "a": "esp",
@@ -21,7 +21,7 @@
    "n": "La página de formación en línea de la SEHH recoge la 3.ª edición del 5 de octubre de 2026 al 5 de enero de 2027. Curso de laboratorio de hemostasia con tres meses para completarlo.",
    "org": "Real Fundación Victoria Eugenia (RFVE), con aval científico de la SETH y la SEHH",
    "t": "Curso online El papel del laboratorio en los trastornos de la coagulación (3.ª edición)",
-   "u": "https://sehh.es/servicios-para-los-socios/formacion-online",
+   "u": "https://rfve.es/",
    "w": "En línea"
   },
   {
@@ -112,6 +112,17 @@
    "org": "Grupo de Trabajo de Enfermería en Coagulopatías de la SETH",
    "u": "https://seth.es/eventos/",
    "n": "La agenda de la SETH lo anuncia para el 19 de enero de 2027, de 16:00 a 17:00, en línea, promovido por su grupo de enfermería en coagulopatías. Ponentes e inscripción por confirmar en la web de la SETH."
+  },
+  {
+   "d": "2027-01-20",
+   "e": "2027-11-30",
+   "t": "Curso Manejo integral del mieloma múltiple tratado con anticuerpos biespecíficos dirigidos a BCMA",
+   "w": "En línea",
+   "a": "esp",
+   "k": "Curso en línea",
+   "org": "e-oncología (plataforma de formación en línea)",
+   "u": "https://e-oncologia.org/cursos/manejo-integral-del-mieloma-multiple-tratado-con-anticuerpos-biespecificos-dirigidos-a-bcma/",
+   "n": "Curso gratuito para profesionales sanitarios, en cuatro módulos a ritmo propio, del 20 de enero al 30 de noviembre de 2027 según la ficha de e-oncología. Incluye farmacología y prevención de infecciones; requiere registro en la plataforma."
   },
   {
    "d": "2027-01-21",
@@ -249,10 +260,10 @@
    "e": "2027-02-19",
    "h": "16:00",
    "k": "Curso",
-   "n": "Sesiones el jueves 18 (16:00-19:20) y el viernes 19 (09:00-12:15) de febrero de 2027, con casos clínico-citológicos y citología digital. Inscripción gratuita hasta el 11 de enero de 2027; 100 plazas presenciales y virtuales ilimitadas.",
+   "n": "Anunciado para el 18 (16:00-19:20) y 19 (09:00-12:15) de febrero de 2027, con inscripción gratuita hasta el 11 de enero. A 1 de enero de 2027 su ficha ya no está disponible en la web de la SEHH ni figura en su agenda: confirmar con la SEHH antes de contar con él.",
    "org": "Grupo Español de Citología Hematológica (GECH) y SEHH",
    "t": "XIV Curso Teórico-Práctico de Diagnóstico Integrado en Hematología (GECH)",
-   "u": "https://sehh.es/oferta-formativa/xiv-curso-teorico-practico-de-diagnostico-integrado-en-hematologia-gech/",
+   "u": "https://sehh.es/oferta-formativa/",
    "w": "Madrid, Salón de Actos de la SEHH (formato híbrido: presencial y virtual)"
   },
   {
@@ -265,17 +276,6 @@
    "org": "Grupo Español de Leucemia Linfocítica Crónica (GELLC)",
    "u": "https://www.gellc.es/evento/17a-reunion-anual-gellc/",
    "n": "Reunión nacional sobre leucemia linfocítica crónica los días 25 y 26 de febrero de 2027. Envío de comunicaciones orales hasta el 31 de enero de 2027."
-  },
-  {
-   "d": "2027-03-02",
-   "e": "2027-03-05",
-   "t": "71.º Congreso Anual de la GTH (GTH 2027)",
-   "w": "Hamburgo, Alemania, Congress Center Hamburg (CCH)",
-   "a": "eur",
-   "k": "Congreso",
-   "org": "Gesellschaft für Thrombose- und Hämostaseforschung (GTH)",
-   "u": "https://gth-online.org/hamburg-2027/",
-   "n": "Congreso de trombosis y hemostasia de la sociedad de habla alemana, del 2 al 5 de marzo de 2027 en Hamburgo, según la web de la GTH."
   },
   {
    "a": "esp",
@@ -295,7 +295,7 @@
    "n": "Ciclo virtual de la SEHH sobre hemoglobinuria paroxística nocturna (29/09/2026 a 09/03/2027); la última sesión trata la nefropatía en HPN. Inscripción en la web de la SEHH.",
    "org": "SEHH",
    "t": "II Encuentros Interregionales HPN: tercera sesión, nefropatía en HPN",
-   "u": "https://sehh.es/oferta-formativa/ii-encuentros-interregionales-hpn/",
+   "u": "https://sehh.es/oferta-formativa/2o-edicion-de-los-encuentros-interregionales-hpn/",
    "w": "En línea (virtual)"
   },
   {
@@ -347,10 +347,10 @@
    "d": "2027-04-14",
    "e": "2027-04-16",
    "k": "Congreso",
-   "n": "Dos agendas de congresos coinciden en fechas del 14 al 16 de abril de 2027 en Praga. Cumbre sobre atención integral en trastornos hemorrágicos; conviene confirmar en la web de la WFH.",
+   "n": "Cumbre sobre novedades en trastornos hemorrágicos y salud musculoesquelética, del 14 al 16 de abril de 2027 en Praga según la web de la WFH. Solo presencial y en inglés; el plazo de resúmenes terminó el 1 de diciembre de 2026.",
    "org": "World Federation of Hemophilia (WFH)",
    "t": "WFH 2027 Comprehensive Care Summit",
-   "u": "https://wfh.org/",
+   "u": "https://wfh.org/ccs/",
    "w": "Praga, República Checa (presencial)"
   },
   {
