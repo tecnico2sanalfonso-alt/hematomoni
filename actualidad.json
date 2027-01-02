@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "updated": "2027-01-01T06:03:41+01:00",
+  "date": "2027-01-02",
+  "updated": "2027-01-02T06:03:35+01:00",
   "regions": {
     "val": [
       {
@@ -56,6 +56,20 @@
       }
     ],
     "eur": [
+      {
+        "t": "EHA2027 (Barcelona, 10-13 de junio): abiertos el envío de abstracts y la inscripción individual",
+        "s": "Desde el 1 de enero de 2027 se pueden enviar abstracts y solicitar ayudas de viaje para el congreso de la EHA; el plazo termina el 1 de marzo (23:59 CET). Hay categorías específicas de trombosis y biología vascular, trastornos hemorrágicos y trastornos plaquetarios. El envío de late-breaking será del 30 de abril al 6 de mayo. Es un anuncio de agenda, no una novedad clínica.",
+        "u": "https://ehaweb.org/connect-network/eha2027-congress/eha2027-abstract-submission",
+        "src": "EHA",
+        "d": "2027-01-01"
+      },
+      {
+        "t": "9.ª reunión europea EHA-EBMT de células CAR-T (Lisboa, 4-6 de febrero): late-breakers hasta el 8 de enero",
+        "s": "El envío de abstracts y casos clínicos late-breaking está abierto del 1 al 8 de enero de 2027 (23:59 CET), con notificación antes del 18 de enero. Está reservado a datos recientes que no pudieron presentarse en el plazo ordinario, ya cerrado. Es un anuncio de agenda, no una novedad clínica.",
+        "u": "https://ehaweb.org/connect-network/meetings/eha-ebmt-9th-european-car-t-cell-meeting/abstract-submission-8",
+        "src": "EHA",
+        "d": "2027-01-01"
+      },
       {
         "t": "Guía de la EHA sobre resultados comunicados por el paciente en ensayos de neoplasias mieloproliferativas Ph negativas",
         "s": "La EHA incorpora a su web (16 de diciembre) la guía para el uso y la comunicación de los resultados percibidos por el paciente (PRO) en ensayos clínicos de neoplasias mieloproliferativas clásicas cromosoma Filadelfia negativas, firmada por Oliva, Ionova, Sobas, Loeffelhardt, Laane y Salek. La guía lleva fecha de publicación del 16 de noviembre de 2026; el texto completo se enlaza en HemaSphere.",
