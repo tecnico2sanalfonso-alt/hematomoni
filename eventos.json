@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "updated": "2027-01-01T06:04:25+01:00",
+ "date": "2027-01-02",
+ "updated": "2027-01-02T06:03:46+01:00",
  "items": [
   {
    "a": "esp",
@@ -71,13 +71,13 @@
   {
    "a": "esp",
    "d": "2027-01-12",
+   "h": "16:00",
    "k": "Curso",
    "n": "Sesión de 16:00 a 18:00 sobre síndromes mielodisplásicos y leucemias secundarias, con participación de la Dra. Elvira Mora (Hospital La Fe). La ficha la marca solo para socios de la SEHH: 195 euros, gratuita con solicitud de beca; conviene confirmar si puede seguirse en línea.",
    "org": "SEHH",
    "t": "Programa de Especialización en Hematología, Curso 3: Hematología Clínica, Neoplasias Mieloides",
    "u": "https://sehh.es/oferta-formativa/programa-de-especializacion-en-hematologia-curso-3-hematologia-clinica-neoplasias-mieloides/",
-   "w": "Madrid, sede de la SEHH",
-   "h": "16:00"
+   "w": "Madrid, sede de la SEHH"
   },
   {
    "a": "esp",
@@ -103,48 +103,48 @@
    "w": "Córdoba, Palacio de Congresos (formato híbrido)"
   },
   {
+   "a": "esp",
    "d": "2027-01-19",
    "h": "16:00",
-   "t": "Webinar Actualización sobre las herramientas digitales de apoyo al seguimiento del paciente con hemofilia",
-   "w": "En línea",
-   "a": "esp",
    "k": "Webinar",
+   "n": "La ficha de la SETH indica el 19 de enero de 2027, de 16:00 a 17:00, en línea, promovido por su grupo de enfermería en coagulopatías. La portada de la SETH muestra también las fechas del 28 al 30 de enero: conviene confirmar el día antes de inscribirse.",
    "org": "Grupo de Trabajo de Enfermería en Coagulopatías de la SETH",
+   "t": "Webinar Actualización sobre las herramientas digitales de apoyo al seguimiento del paciente con hemofilia",
    "u": "https://seth.es/eventos/",
-   "n": "La agenda de la SETH lo anuncia para el 19 de enero de 2027, de 16:00 a 17:00, en línea, promovido por su grupo de enfermería en coagulopatías. Ponentes e inscripción por confirmar en la web de la SETH."
+   "w": "En línea"
   },
   {
+   "a": "esp",
    "d": "2027-01-20",
    "e": "2027-11-30",
-   "t": "Curso Manejo integral del mieloma múltiple tratado con anticuerpos biespecíficos dirigidos a BCMA",
-   "w": "En línea",
-   "a": "esp",
    "k": "Curso en línea",
+   "n": "Curso gratuito para profesionales sanitarios, en cuatro módulos a ritmo propio, del 20 de enero al 30 de noviembre de 2027 según la ficha de e-oncología. Incluye farmacología y prevención de infecciones; requiere registro en la plataforma.",
    "org": "e-oncología (plataforma de formación en línea)",
+   "t": "Curso Manejo integral del mieloma múltiple tratado con anticuerpos biespecíficos dirigidos a BCMA",
    "u": "https://e-oncologia.org/cursos/manejo-integral-del-mieloma-multiple-tratado-con-anticuerpos-biespecificos-dirigidos-a-bcma/",
-   "n": "Curso gratuito para profesionales sanitarios, en cuatro módulos a ritmo propio, del 20 de enero al 30 de noviembre de 2027 según la ficha de e-oncología. Incluye farmacología y prevención de infecciones; requiere registro en la plataforma."
+   "w": "En línea"
   },
   {
+   "a": "eur",
    "d": "2027-01-21",
    "e": "2027-06-17",
    "h": "17:00",
-   "t": "Serie de webinars acreditados Hot Topics in Clinical Haemophilia",
-   "w": "En línea",
-   "a": "eur",
    "k": "Serie de webinars",
+   "n": "Seis sesiones en línea para profesionales sanitarios, los jueves de 17:00 a 18:00 CET (21 ene, 25 feb, 11 mar, 22 abr, 20 may y 17 jun de 2027), acreditadas con créditos CME. Temas: tratamientos con y sin factor, inhibidores, hemofilia no grave, salud articular, mujeres con hemofilia y terapia génica.",
    "org": "EAHAD, EHA y ERN-EuroBloodNet",
+   "t": "Serie de webinars acreditados Hot Topics in Clinical Haemophilia",
    "u": "https://eurobloodnet.eu/news/766/new-accredited-webinar-series-hot-topics-in-clinical-haemophilia",
-   "n": "Seis sesiones en línea para profesionales sanitarios, los jueves de 17:00 a 18:00 CET (21 ene, 25 feb, 11 mar, 22 abr, 20 may y 17 jun de 2027), acreditadas con créditos CME. Temas: tratamientos con y sin factor, inhibidores, hemofilia no grave, salud articular, mujeres con hemofilia y terapia génica."
+   "w": "En línea"
   },
   {
-   "d": "2027-01-26",
-   "t": "Post ASH 2027 del GEMFIN",
-   "w": "Formato por confirmar en la web del GEMFIN",
    "a": "esp",
+   "d": "2027-01-26",
    "k": "Reunión post-congreso",
+   "n": "La agenda 2027 del GEMFIN la fija para el 26 de enero de 2027, con programa descargable en la misma página. Horario y formato por confirmar.",
    "org": "Grupo Español de Enfermedades Mieloproliferativas Crónicas Filadelfia Negativas (GEMFIN)",
+   "t": "Post ASH 2027 del GEMFIN",
    "u": "https://www.gemfin.org/agenda-2027/",
-   "n": "La agenda 2027 del GEMFIN la fija para el 26 de enero de 2027, con programa descargable en la misma página. Horario y formato por confirmar."
+   "w": "Formato por confirmar en la web del GEMFIN"
   },
   {
    "a": "esp",
@@ -169,47 +169,47 @@
    "w": "Oporto, Portugal, Fundação António Cupertino de Miranda (presencial y en línea)"
   },
   {
+   "a": "esp",
    "d": "2027-01-28",
    "e": "2027-01-29",
-   "t": "14.º Workshop LMA PETHEMA",
-   "w": "Madrid, Hotel Puerta de América",
-   "a": "esp",
    "k": "Workshop",
+   "n": "Reunión sobre leucemia mieloide aguda anunciada para el 28 y 29 de enero de 2027 en el aviso de reserva de fecha de PETHEMA. Programa detallado aún no localizado.",
    "org": "Fundación PETHEMA (grupo de trabajo LMA)",
+   "t": "14.º Workshop LMA PETHEMA",
    "u": "https://www.fundacionpethema.es/eventos-cientificos-prensa-14o-workshop-lma-pethema-reserva-la-fecha",
-   "n": "Reunión sobre leucemia mieloide aguda anunciada para el 28 y 29 de enero de 2027 en el aviso de reserva de fecha de PETHEMA. Programa detallado aún no localizado."
+   "w": "Madrid, Hotel Puerta de América"
   },
   {
-   "d": "2027-01-28",
-   "t": "Webinar Novedades en Linfomas: lo más destacado de ASH 2026 e ISHL14",
-   "w": "En línea",
    "a": "esp",
+   "d": "2027-01-28",
    "k": "Webinar",
+   "n": "La web de GELTAMO lo anuncia para el 28 de enero. Horario e inscripción aún no localizados; sus webinars se publican en la sede virtual del grupo.",
    "org": "GELTAMO",
+   "t": "Webinar Novedades en Linfomas: lo más destacado de ASH 2026 e ISHL14",
    "u": "https://www.geltamo.com/",
-   "n": "La web de GELTAMO lo anuncia para el 28 de enero. Horario e inscripción aún no localizados; sus webinars se publican en la sede virtual del grupo."
+   "w": "En línea"
   },
   {
+   "a": "esp",
    "d": "2027-02-01",
    "e": "2027-05-30",
-   "t": "Campus Neodiadhema 2026-2027, Curso 5: Desórdenes hemostáticos adquiridos. Hemorragia crítica",
-   "w": "En línea",
-   "a": "esp",
    "k": "Curso en línea",
+   "n": "Curso en línea de 60 horas y 240 euros, del 1 de febrero al 30 de mayo de 2027 según FEUGA. Los residentes pueden cursarlo, aunque sin créditos de formación continuada; plazo de matrícula por confirmar.",
    "org": "Campus Neodiadhema, gestionado por FEUGA",
+   "t": "Campus Neodiadhema 2026-2027, Curso 5: Desórdenes hemostáticos adquiridos. Hemorragia crítica",
    "u": "https://www.feuga.es/cursos/campus-neodiadhema-2026-2027-curso-5-desordenes-hemostaticos-adquiridos-hemorragia-critica/",
-   "n": "Curso en línea de 60 horas y 240 euros, del 1 de febrero al 30 de mayo de 2027 según FEUGA. Los residentes pueden cursarlo, aunque sin créditos de formación continuada; plazo de matrícula por confirmar."
+   "w": "En línea"
   },
   {
+   "a": "val",
    "d": "2027-02-01",
    "e": "2027-02-03",
-   "t": "XIII Curso Taller de Inmunohematología de la SETS",
-   "w": "Valencia, Ilustre Colegio Oficial de Médicos (Sala Chuliá Campos), presencial",
-   "a": "val",
    "k": "Curso",
+   "n": "Según el programa preliminar, del 1 al 3 de febrero de 2027 con 80 plazas; trata discrepancias ABO, RhD, paneles de anticuerpos y pruebas pretransfusionales. Cuota de 400 euros para socios de la SETS y 550 euros para no socios; conviene confirmar si quedan plazas.",
    "org": "Sociedad Española de Transfusión Sanguínea y Terapia Celular (SETS)",
+   "t": "XIII Curso Taller de Inmunohematología de la SETS",
    "u": "https://www.sets.es/index.php/formacion/cursos-organizados-por-la-sets",
-   "n": "Según el programa preliminar, del 1 al 3 de febrero de 2027 con 80 plazas; trata discrepancias ABO, RhD, paneles de anticuerpos y pruebas pretransfusionales. Cuota de 400 euros para socios de la SETS y 550 euros para no socios; conviene confirmar si quedan plazas."
+   "w": "Valencia, Ilustre Colegio Oficial de Médicos (Sala Chuliá Campos), presencial"
   },
   {
    "a": "eur",
@@ -234,48 +234,36 @@
    "w": "Valencia (sede por confirmar)"
   },
   {
+   "a": "esp",
    "d": "2027-02-12",
-   "t": "XIII Workshop de Hematogeriatría del GEHEG",
-   "w": "Madrid, sede de la SEHH",
-   "a": "esp",
    "k": "Workshop",
+   "n": "La web del GEHEG y el calendario 2027 de Campus Sanofi coinciden en el 12 de febrero de 2027 en Madrid. Programa preliminar descargable en la página del grupo; horario e inscripción por confirmar.",
    "org": "Grupo Español de Hematogeriatría (GEHEG)",
+   "t": "XIII Workshop de Hematogeriatría del GEHEG",
    "u": "https://www.geheg.net/reuniones/",
-   "n": "La web del GEHEG y el calendario 2027 de Campus Sanofi coinciden en el 12 de febrero de 2027 en Madrid. Programa preliminar descargable en la página del grupo; horario e inscripción por confirmar."
+   "w": "Madrid, sede de la SEHH"
   },
   {
+   "a": "esp",
    "d": "2027-02-18",
    "e": "2027-02-19",
-   "t": "SOHO Spain 2027",
-   "w": "Madrid, Hotel NH Collection Madrid Eurobuilding (formato híbrido)",
-   "a": "esp",
    "k": "Congreso",
+   "n": "Congreso de oncología hematológica los días 18 y 19 de febrero de 2027, en formato presencial y virtual, según la agenda de la SEHH. Programa detallado por confirmar.",
    "org": "Society of Hematologic Oncology (SOHO) España",
+   "t": "SOHO Spain 2027",
    "u": "https://sehh.es/agenda/soho-spain-2027/",
-   "n": "Congreso de oncología hematológica los días 18 y 19 de febrero de 2027, en formato presencial y virtual, según la agenda de la SEHH. Programa detallado por confirmar."
+   "w": "Madrid, Hotel NH Collection Madrid Eurobuilding (formato híbrido)"
   },
   {
    "a": "esp",
-   "d": "2027-02-18",
-   "e": "2027-02-19",
-   "h": "16:00",
-   "k": "Curso",
-   "n": "Anunciado para el 18 (16:00-19:20) y 19 (09:00-12:15) de febrero de 2027, con inscripción gratuita hasta el 11 de enero. A 1 de enero de 2027 su ficha ya no está disponible en la web de la SEHH ni figura en su agenda: confirmar con la SEHH antes de contar con él.",
-   "org": "Grupo Español de Citología Hematológica (GECH) y SEHH",
-   "t": "XIV Curso Teórico-Práctico de Diagnóstico Integrado en Hematología (GECH)",
-   "u": "https://sehh.es/oferta-formativa/",
-   "w": "Madrid, Salón de Actos de la SEHH (formato híbrido: presencial y virtual)"
-  },
-  {
    "d": "2027-02-25",
    "e": "2027-02-26",
-   "t": "17.ª Reunión Anual del GELLC",
-   "w": "Santiago de Compostela, Palacio de Congresos y Exposiciones de Galicia",
-   "a": "esp",
    "k": "Reunión anual",
+   "n": "Reunión nacional sobre leucemia linfocítica crónica los días 25 y 26 de febrero de 2027. Envío de comunicaciones orales hasta el 31 de enero de 2027.",
    "org": "Grupo Español de Leucemia Linfocítica Crónica (GELLC)",
+   "t": "17.ª Reunión Anual del GELLC",
    "u": "https://www.gellc.es/evento/17a-reunion-anual-gellc/",
-   "n": "Reunión nacional sobre leucemia linfocítica crónica los días 25 y 26 de febrero de 2027. Envío de comunicaciones orales hasta el 31 de enero de 2027."
+   "w": "Santiago de Compostela, Palacio de Congresos y Exposiciones de Galicia"
   },
   {
    "a": "esp",
@@ -310,26 +298,26 @@
    "w": "Málaga, Hotel Ilunion Málaga (presencial)"
   },
   {
+   "a": "esp",
    "d": "2027-03-11",
    "e": "2027-03-12",
-   "t": "SETH AL DÍA 2027: XXI Curso de Formación Continuada en Trombosis y Hemostasia y XXV Puesta al Día en Tratamiento Antitrombótico",
-   "w": "Sitges (Barcelona), Hotel Calípolis (presencial)",
-   "a": "esp",
    "k": "Curso",
+   "n": "Los dos cursos de referencia de la SETH, reunidos los días 11 y 12 de marzo de 2027 en Sitges. Programa e inscripción aún no localizados.",
    "org": "Sociedad Española de Trombosis y Hemostasia (SETH)",
+   "t": "SETH AL DÍA 2027: XXI Curso de Formación Continuada en Trombosis y Hemostasia y XXV Puesta al Día en Tratamiento Antitrombótico",
    "u": "https://seth.es/proximos-webinars-y-actividades-formativas-de-la-seth/",
-   "n": "Los dos cursos de referencia de la SETH, reunidos los días 11 y 12 de marzo de 2027 en Sitges. Programa e inscripción aún no localizados."
+   "w": "Sitges (Barcelona), Hotel Calípolis (presencial)"
   },
   {
+   "a": "esp",
    "d": "2027-03-12",
    "h": "08:30",
-   "t": "Érase una vez las plaquetas: jornada de hematología pediátrica",
-   "w": "Barcelona, Hospital Sant Joan de Déu (presencial y en línea)",
-   "a": "esp",
    "k": "Jornada",
+   "n": "Jornada híbrida de 08:30 a 16:15 sobre patologías plaquetarias en la edad pediátrica. Cuota de 95 euros en línea (inscripción hasta el 10 de febrero de 2027) y 125 euros presencial.",
    "org": "Aula de Pediatría del Hospital Sant Joan de Déu, con aval de la SETH",
+   "t": "Érase una vez las plaquetas: jornada de hematología pediátrica",
    "u": "https://formacion.sjdhospitalbarcelona.org/es/formaciones/hematologia-pediatrica",
-   "n": "Jornada híbrida de 08:30 a 16:15 sobre patologías plaquetarias en la edad pediátrica. Cuota de 95 euros en línea (inscripción hasta el 10 de febrero de 2027) y 125 euros presencial."
+   "w": "Barcelona, Hospital Sant Joan de Déu (presencial y en línea)"
   },
   {
    "a": "eur",
@@ -352,6 +340,17 @@
    "t": "WFH 2027 Comprehensive Care Summit",
    "u": "https://wfh.org/ccs/",
    "w": "Praga, República Checa (presencial)"
+  },
+  {
+   "d": "2027-04-15",
+   "e": "2027-11-30",
+   "t": "Curso Integral de Biespecíficos (2.ª edición)",
+   "w": "Formato híbrido (presencial y virtual)",
+   "a": "esp",
+   "k": "Curso",
+   "org": "SEHH y FEHH",
+   "u": "https://sehh.es/oferta-formativa/2o-edicion-curso-integral-de-biespecificos/",
+   "n": "Curso gratuito sobre anticuerpos biespecíficos en mieloma, con 45 plazas y solicitud hasta el 12 de marzo de 2027 o hasta completar aforo. Solo para socios de la SEHH con título de especialista, por lo que no está abierto a residentes."
   },
   {
    "a": "esp",
@@ -386,15 +385,15 @@
    "w": "Valencia, Museo de las Ciencias Príncipe Felipe"
   },
   {
+   "a": "esp",
    "d": "2027-05-26",
    "e": "2027-05-28",
-   "t": "36.º Congreso Nacional de la SETS",
-   "w": "Zaragoza, Auditorio de Zaragoza Princesa Leonor",
-   "a": "esp",
    "k": "Congreso",
+   "n": "Congreso nacional de transfusión sanguínea y terapia celular, del 26 al 28 de mayo de 2027 según la web oficial del congreso.",
    "org": "Sociedad Española de Transfusión Sanguínea y Terapia Celular (SETS)",
+   "t": "36.º Congreso Nacional de la SETS",
    "u": "https://www.congresosets.com/",
-   "n": "Congreso nacional de transfusión sanguínea y terapia celular, del 26 al 28 de mayo de 2027 según la web oficial del congreso."
+   "w": "Zaragoza, Auditorio de Zaragoza Princesa Leonor"
   },
   {
    "a": "esp",
